@@ -1,0 +1,2769 @@
+fileFormatVersion: 2
+guid: cf4327e0f8fd1b44fb49af7e5f5c202b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8091256643501450524
+    second: obstacles_and_pickups_atlas_0
+  - first:
+      213: -7071550940589981450
+    second: obstacles_and_pickups_atlas_1
+  - first:
+      213: -3322723162196418875
+    second: obstacles_and_pickups_atlas_2
+  - first:
+      213: -6112682459301056249
+    second: obstacles_and_pickups_atlas_3
+  - first:
+      213: -4902982054316185753
+    second: obstacles_and_pickups_atlas_4
+  - first:
+      213: 6095140532944317687
+    second: obstacles_and_pickups_atlas_5
+  - first:
+      213: -5226650990961528920
+    second: obstacles_and_pickups_atlas_6
+  - first:
+      213: -8807054503503141759
+    second: obstacles_and_pickups_atlas_7
+  - first:
+      213: -5468774471287394758
+    second: obstacles_and_pickups_atlas_8
+  - first:
+      213: 6231607412036441907
+    second: obstacles_and_pickups_atlas_9
+  - first:
+      213: -3499310270693932686
+    second: obstacles_and_pickups_atlas_10
+  - first:
+      213: 6582826597440440880
+    second: obstacles_and_pickups_atlas_11
+  - first:
+      213: 6879608411818533264
+    second: obstacles_and_pickups_atlas_12
+  - first:
+      213: 939336717102258325
+    second: obstacles_and_pickups_atlas_13
+  - first:
+      213: -2297649920372326333
+    second: obstacles_and_pickups_atlas_14
+  - first:
+      213: -4077377300650125121
+    second: obstacles_and_pickups_atlas_15
+  - first:
+      213: 1858425900269836244
+    second: obstacles_and_pickups_atlas_16
+  - first:
+      213: 1036105684063379920
+    second: obstacles_and_pickups_atlas_17
+  - first:
+      213: -8927797658225826373
+    second: obstacles_and_pickups_atlas_18
+  - first:
+      213: -8815847002100721447
+    second: obstacles_and_pickups_atlas_19
+  - first:
+      213: -2114943685101805761
+    second: obstacles_and_pickups_atlas_20
+  - first:
+      213: 8977342675516760446
+    second: obstacles_and_pickups_atlas_21
+  - first:
+      213: 674427383867351070
+    second: obstacles_and_pickups_atlas_22
+  - first:
+      213: -6044972986643135951
+    second: obstacles_and_pickups_atlas_23
+  - first:
+      213: 1755166466903264364
+    second: obstacles_and_pickups_atlas_24
+  - first:
+      213: -236545345218186741
+    second: obstacles_and_pickups_atlas_25
+  - first:
+      213: 72213900547596667
+    second: obstacles_and_pickups_atlas_26
+  - first:
+      213: -6264886220621784508
+    second: obstacles_and_pickups_atlas_27
+  - first:
+      213: -8794686357344605227
+    second: obstacles_and_pickups_atlas_28
+  - first:
+      213: 4978641881878626845
+    second: obstacles_and_pickups_atlas_29
+  - first:
+      213: 2768278612096240524
+    second: obstacles_and_pickups_atlas_30
+  - first:
+      213: 2443610154736654274
+    second: obstacles_and_pickups_atlas_31
+  - first:
+      213: 5345252136930364229
+    second: obstacles_and_pickups_atlas_32
+  - first:
+      213: 6501823675896174968
+    second: obstacles_and_pickups_atlas_33
+  - first:
+      213: 5676924276191372972
+    second: obstacles_and_pickups_atlas_34
+  - first:
+      213: -6650716568324277724
+    second: obstacles_and_pickups_atlas_35
+  - first:
+      213: 3837385043894143829
+    second: obstacles_and_pickups_atlas_36
+  - first:
+      213: -6436683884005894498
+    second: obstacles_and_pickups_atlas_37
+  - first:
+      213: -2904971821928639398
+    second: obstacles_and_pickups_atlas_38
+  - first:
+      213: -7245732410475346664
+    second: obstacles_and_pickups_atlas_39
+  - first:
+      213: -8428750334301506106
+    second: obstacles_and_pickups_atlas_40
+  - first:
+      213: 4988082543672216189
+    second: obstacles_and_pickups_atlas_41
+  - first:
+      213: -1714797138504895731
+    second: obstacles_and_pickups_atlas_42
+  - first:
+      213: -3477498962442728300
+    second: obstacles_and_pickups_atlas_43
+  - first:
+      213: -379419728409755864
+    second: obstacles_and_pickups_atlas_44
+  - first:
+      213: -4697916602052546185
+    second: obstacles_and_pickups_atlas_45
+  - first:
+      213: 1271039999963413637
+    second: obstacles_and_pickups_atlas_46
+  - first:
+      213: -5088427942279638284
+    second: obstacles_and_pickups_atlas_47
+  - first:
+      213: 7184473121412273786
+    second: obstacles_and_pickups_atlas_48
+  - first:
+      213: -936185631490609911
+    second: obstacles_and_pickups_atlas_49
+  - first:
+      213: -7047925300125311696
+    second: obstacles_and_pickups_atlas_50
+  - first:
+      213: -4824333014865191208
+    second: obstacles_and_pickups_atlas_51
+  - first:
+      213: -4386729321429504727
+    second: obstacles_and_pickups_atlas_52
+  - first:
+      213: -386539452352159703
+    second: obstacles_and_pickups_atlas_53
+  - first:
+      213: -2476814651380780194
+    second: obstacles_and_pickups_atlas_54
+  - first:
+      213: 7640496415403894238
+    second: obstacles_and_pickups_atlas_55
+  - first:
+      213: -1007797499426591735
+    second: obstacles_and_pickups_atlas_56
+  - first:
+      213: 5496167210636407191
+    second: obstacles_and_pickups_atlas_57
+  - first:
+      213: -5596614158269656811
+    second: obstacles_and_pickups_atlas_58
+  - first:
+      213: -1644571155673503271
+    second: obstacles_and_pickups_atlas_59
+  - first:
+      213: -7351209870016362457
+    second: obstacles_and_pickups_atlas_60
+  - first:
+      213: -1010736506403590412
+    second: obstacles_and_pickups_atlas_61
+  - first:
+      213: -4384787514682879850
+    second: obstacles_and_pickups_atlas_62
+  - first:
+      213: -4334993864861208211
+    second: obstacles_and_pickups_atlas_63
+  - first:
+      213: 4624723724389473933
+    second: obstacles_and_pickups_atlas_64
+  - first:
+      213: 1500188550532619361
+    second: obstacles_and_pickups_atlas_65
+  - first:
+      213: 3413829233204757940
+    second: obstacles_and_pickups_atlas_66
+  - first:
+      213: -2839140993820848533
+    second: obstacles_and_pickups_atlas_67
+  - first:
+      213: -1397496504978303930
+    second: obstacles_and_pickups_atlas_68
+  - first:
+      213: 1093603790501334367
+    second: obstacles_and_pickups_atlas_69
+  - first:
+      213: 4998203392514483334
+    second: obstacles_and_pickups_atlas_70
+  - first:
+      213: 9039721787369665318
+    second: obstacles_and_pickups_atlas_71
+  - first:
+      213: 2595082634583162833
+    second: obstacles_and_pickups_atlas_72
+  - first:
+      213: 7332785934019083777
+    second: obstacles_and_pickups_atlas_73
+  - first:
+      213: -7686455751955357509
+    second: obstacles_and_pickups_atlas_74
+  - first:
+      213: -2987682541215169728
+    second: obstacles_and_pickups_atlas_75
+  - first:
+      213: -4981143644622245022
+    second: obstacles_and_pickups_atlas_76
+  - first:
+      213: 4627172229253056998
+    second: obstacles_and_pickups_atlas_77
+  - first:
+      213: 8182079775112167680
+    second: obstacles_and_pickups_atlas_78
+  - first:
+      213: -4799640479747498604
+    second: obstacles_and_pickups_atlas_79
+  - first:
+      213: -2981199544328473970
+    second: obstacles_and_pickups_atlas_80
+  - first:
+      213: 9014839778129555365
+    second: obstacles_and_pickups_atlas_81
+  - first:
+      213: -3305717762821011137
+    second: obstacles_and_pickups_atlas_82
+  - first:
+      213: -8587218103208958660
+    second: obstacles_and_pickups_atlas_83
+  - first:
+      213: -6313798249438070804
+    second: obstacles_and_pickups_atlas_84
+  - first:
+      213: -5465820938723009603
+    second: obstacles_and_pickups_atlas_85
+  - first:
+      213: 4989217520352178165
+    second: obstacles_and_pickups_atlas_86
+  - first:
+      213: -3798481748604215877
+    second: obstacles_and_pickups_atlas_87
+  - first:
+      213: -4448626839360396175
+    second: obstacles_and_pickups_atlas_88
+  - first:
+      213: 7973012056477075692
+    second: obstacles_and_pickups_atlas_89
+  - first:
+      213: -8262655997015287204
+    second: obstacles_and_pickups_atlas_90
+  - first:
+      213: -6553829532297832272
+    second: obstacles_and_pickups_atlas_91
+  - first:
+      213: 4302037252081695951
+    second: obstacles_and_pickups_atlas_92
+  - first:
+      213: 5744551269486483176
+    second: obstacles_and_pickups_atlas_93
+  - first:
+      213: -4362208073611147792
+    second: obstacles_and_pickups_atlas_94
+  - first:
+      213: 8073667873464663102
+    second: obstacles_and_pickups_atlas_95
+  - first:
+      213: 2740529525696084231
+    second: obstacles_and_pickups_atlas_96
+  - first:
+      213: -3531694863589048998
+    second: obstacles_and_pickups_atlas_97
+  - first:
+      213: -2662634611712286673
+    second: obstacles_and_pickups_atlas_98
+  - first:
+      213: 5654959627835075829
+    second: obstacles_and_pickups_atlas_99
+  - first:
+      213: -5415293672278473375
+    second: obstacles_and_pickups_atlas_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 870
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c156c664c0be94070800000000000000
+      internalID: 8091256643501450524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 818
+        width: 48
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f00e0fd2edccdd90800000000000000
+      internalID: -7071550940589981450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 852
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ced15673e053e1d0800000000000000
+      internalID: -3322723162196418875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_3
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 809
+        width: 83
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701799c80b36b2ba0800000000000000
+      internalID: -6112682459301056249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_4
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 852
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7676e587ccb15fbb0800000000000000
+      internalID: -4902982054316185753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_5
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 761
+        width: 63
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc2b32750a469450800000000000000
+      internalID: 6095140532944317687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_6
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 856
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af6bce9d943777b0800000000000000
+      internalID: -5226650990961528920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_7
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 876
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184e031479e07c580800000000000000
+      internalID: -8807054503503141759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_8
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 876
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ea03ad7920b14b0800000000000000
+      internalID: -5468774471287394758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_9
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 751
+        width: 124
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3379f1ebced1b7650800000000000000
+      internalID: 6231607412036441907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_10
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 825
+        width: 124
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271896459d3ff6fc0800000000000000
+      internalID: -3499310270693932686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_11
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 777
+        width: 112
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a4e6eb9e5ea5b50800000000000000
+      internalID: 6582826597440440880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_12
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 868
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091ab3c9667497f50800000000000000
+      internalID: 6879608411818533264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_13
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 787
+        width: 96
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5989c5374c1390d00800000000000000
+      internalID: 939336717102258325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 761
+        width: 60
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340c006229b1d10e0800000000000000
+      internalID: -2297649920372326333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_15
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 380
+        width: 464
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8128ba2fe3a67c0800000000000000
+      internalID: -4077377300650125121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_16
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 838
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d718fa82847ac910800000000000000
+      internalID: 1858425900269836244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_17
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 858
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d16c5051acf06e00800000000000000
+      internalID: 1036105684063379920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_18
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 852
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5a2e2d4571a1480800000000000000
+      internalID: -8927797658225826373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_19
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 838
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d818952cd1d7a580800000000000000
+      internalID: -8815847002100721447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_20
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 856
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f1d818ce536a2e0800000000000000
+      internalID: -2114943685101805761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_21
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 761
+        width: 108
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71a121799de59c70800000000000000
+      internalID: 8977342675516760446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_22
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 852
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10a532e12c0c5900800000000000000
+      internalID: 674427383867351070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_23
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 862
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132cd46a811fb1ca0800000000000000
+      internalID: -6044972986643135951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_24
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 757
+        width: 98
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c42753a9a9b5810800000000000000
+      internalID: 1755166466903264364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_25
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 811
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b027ff4034f97bcf0800000000000000
+      internalID: -236545345218186741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_26
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 852
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b712cf1f82e800100800000000000000
+      internalID: 72213900547596667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_27
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 819
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a5995dc27ae09a0800000000000000
+      internalID: -6264886220621784508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_28
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 821
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db208faa5ff2f580800000000000000
+      internalID: -8794686357344605227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_29
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 854
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d120241e960b71540800000000000000
+      internalID: 4978641881878626845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_30
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 856
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bce411bb6ea6620800000000000000
+      internalID: 2768278612096240524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_31
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 838
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c79d9a2d7279e120800000000000000
+      internalID: 2443610154736654274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_32
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 779
+        width: 30
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bc1a88f762e2a40800000000000000
+      internalID: 5345252136930364229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_33
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 849
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87914026f2e1b3a50800000000000000
+      internalID: 6501823675896174968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_34
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 838
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6ad233d8c78ce40800000000000000
+      internalID: 5676924276191372972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_35
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 836
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42af933a488e3b3a0800000000000000
+      internalID: -6650716568324277724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_36
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 838
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b05b7bd51214530800000000000000
+      internalID: 3837385043894143829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_37
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 838
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96d85a4c1e4ca6a0800000000000000
+      internalID: -6436683884005894498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_38
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 836
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a549c67e4877fa7d0800000000000000
+      internalID: -2904971821928639398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_39
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 838
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815051023ccf17b90800000000000000
+      internalID: -7245732410475346664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_40
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 829
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5f0877a30170b80800000000000000
+      internalID: -8428750334301506106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_41
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 752
+        width: 61
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ac8ed35aa393540800000000000000
+      internalID: 4988082543672216189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_42
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 818
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d033f818611d338e0800000000000000
+      internalID: -1714797138504895731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_43
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 840
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ccfc44e117dbfc0800000000000000
+      internalID: -3477498962442728300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_44
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 838
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f7c5b64c70cbaf0800000000000000
+      internalID: -379419728409755864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_45
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 838
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7717f36bdb5adceb0800000000000000
+      internalID: -4697916602052546185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_46
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 797
+        width: 39
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cb12d4524a3a110800000000000000
+      internalID: 1271039999963413637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_47
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 779
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f210430fb54269b0800000000000000
+      internalID: -5088427942279638284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_48
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 813
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76de1c2d3064b360800000000000000
+      internalID: 7184473121412273786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_49
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 817
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d6d27d0200203f0800000000000000
+      internalID: -936185631490609911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_50
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 824
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03dda82f74db03e90800000000000000
+      internalID: -7047925300125311696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_51
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 826
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de55c2fea68c0db0800000000000000
+      internalID: -4824333014865191208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_52
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 823
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d676e8ce43f13c0800000000000000
+      internalID: -4386729321429504727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_53
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 807
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92020e28a6cb2aaf0800000000000000
+      internalID: -386539452352159703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_54
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 801
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5337f1823690add0800000000000000
+      internalID: -2476814651380780194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_55
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 781
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed56bcb320f780a60800000000000000
+      internalID: 7640496415403894238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_56
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 813
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ca62983859302f0800000000000000
+      internalID: -1007797499426591735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_57
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 813
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791f12845fe464c40800000000000000
+      internalID: 5496167210636407191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_58
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 805
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5115a6f3315d452b0800000000000000
+      internalID: -5596614158269656811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_59
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 757
+        width: 94
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d92a3a4f3f4d29e0800000000000000
+      internalID: -1644571155673503271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_60
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 803
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728445452914bf990800000000000000
+      internalID: -7351209870016362457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_61
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 755
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe6b46a08429f1f0800000000000000
+      internalID: -1010736506403590412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_62
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 779
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69052cbacfa1623c0800000000000000
+      internalID: -4384787514682879850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_63
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 789
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6133753c0207d3c0800000000000000
+      internalID: -4334993864861208211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_64
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 773
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e5e8879b15e2040800000000000000
+      internalID: 4624723724389473933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_65
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 789
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cda92d98db1d410800000000000000
+      internalID: 1500188550532619361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_66
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 789
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b58301b99b506f20800000000000000
+      internalID: 3413829233204757940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_67
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 791
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e0f0cfe485998d0800000000000000
+      internalID: -2839140993820848533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_68
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 790
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6441bed35581b9ce0800000000000000
+      internalID: -1397496504978303930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_69
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 763
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d4ad17ad24d2f00800000000000000
+      internalID: 1093603790501334367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_70
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 781
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6846afdf08f2d5540800000000000000
+      internalID: 4998203392514483334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_71
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 773
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6233784321b837d70800000000000000
+      internalID: 9039721787369665318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_72
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 757
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df3d1528e5930420800000000000000
+      internalID: 2595082634583162833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_73
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 763
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e303bc4f943c560800000000000000
+      internalID: 7332785934019083777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_74
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 757
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb061fad739345590800000000000000
+      internalID: -7686455751955357509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_75
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 757
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043cb35ee8e9986d0800000000000000
+      internalID: -2987682541215169728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 317
+        width: 1332
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263b8171f3c6fdab0800000000000000
+      internalID: -4981143644622245022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_77
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 751
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e94e2f60a4073040800000000000000
+      internalID: 4627172229253056998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_78
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 747
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001087774369c8170800000000000000
+      internalID: 8182079775112167680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_79
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 746
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d901bc960446db0800000000000000
+      internalID: -4799640479747498604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_80
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 733
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82bebb3fc6a0a6d0800000000000000
+      internalID: -2981199544328473970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_81
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 741
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af297af3052b1d70800000000000000
+      internalID: 9014839778129555365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_82
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 725
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39ca5b853bbf12d0800000000000000
+      internalID: -3305717762821011137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_83
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 455
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c352d65d1a214d880800000000000000
+      internalID: -8587218103208958660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_84
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 448
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7b2cea1f1e068a0800000000000000
+      internalID: -6313798249438070804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_85
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 437
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbd58db0d08524b0800000000000000
+      internalID: -5465820938723009603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_86
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 451
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff2fb796e24d3540800000000000000
+      internalID: 4989217520352178165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_87
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 437
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd14a099f4194bc0800000000000000
+      internalID: -3798481748604215877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_88
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 434
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174a7ad957d4342c0800000000000000
+      internalID: -4448626839360396175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_89
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 404
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce80938f834d5ae60800000000000000
+      internalID: 7973012056477075692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_90
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 398
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a17ace526255d80800000000000000
+      internalID: -8262655997015287204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_91
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 360
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b85ce893ce1c05a0800000000000000
+      internalID: -6553829532297832272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_92
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 370
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccb3dc6618e3bb30800000000000000
+      internalID: 4302037252081695951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_93
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 372
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6d2c391feb8bf40800000000000000
+      internalID: 5744551269486483176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_94
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 329
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f501187ed25673c0800000000000000
+      internalID: -4362208073611147792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_95
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 35
+        width: 507
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c3850a72e6b0070800000000000000
+      internalID: 8073667873464663102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 467
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709b59b6511580620800000000000000
+      internalID: 2740529525696084231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_97
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 211
+        width: 44
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5df3b8bb36ecfec0800000000000000
+      internalID: -3531694863589048998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_98
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 0
+        width: 422
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20aa3a8deb6c0bd0800000000000000
+      internalID: -2662634611712286673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_99
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 164
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fce84cf1d37a7e40800000000000000
+      internalID: 5654959627835075829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacles_and_pickups_atlas_100
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165cb65b81309d4b0800000000000000
+      internalID: -5415293672278473375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      obstacles_and_pickups_atlas_0: 8091256643501450524
+      obstacles_and_pickups_atlas_1: -7071550940589981450
+      obstacles_and_pickups_atlas_10: -3499310270693932686
+      obstacles_and_pickups_atlas_100: -5415293672278473375
+      obstacles_and_pickups_atlas_11: 6582826597440440880
+      obstacles_and_pickups_atlas_12: 6879608411818533264
+      obstacles_and_pickups_atlas_13: 939336717102258325
+      obstacles_and_pickups_atlas_14: -2297649920372326333
+      obstacles_and_pickups_atlas_15: -4077377300650125121
+      obstacles_and_pickups_atlas_16: 1858425900269836244
+      obstacles_and_pickups_atlas_17: 1036105684063379920
+      obstacles_and_pickups_atlas_18: -8927797658225826373
+      obstacles_and_pickups_atlas_19: -8815847002100721447
+      obstacles_and_pickups_atlas_2: -3322723162196418875
+      obstacles_and_pickups_atlas_20: -2114943685101805761
+      obstacles_and_pickups_atlas_21: 8977342675516760446
+      obstacles_and_pickups_atlas_22: 674427383867351070
+      obstacles_and_pickups_atlas_23: -6044972986643135951
+      obstacles_and_pickups_atlas_24: 1755166466903264364
+      obstacles_and_pickups_atlas_25: -236545345218186741
+      obstacles_and_pickups_atlas_26: 72213900547596667
+      obstacles_and_pickups_atlas_27: -6264886220621784508
+      obstacles_and_pickups_atlas_28: -8794686357344605227
+      obstacles_and_pickups_atlas_29: 4978641881878626845
+      obstacles_and_pickups_atlas_3: -6112682459301056249
+      obstacles_and_pickups_atlas_30: 2768278612096240524
+      obstacles_and_pickups_atlas_31: 2443610154736654274
+      obstacles_and_pickups_atlas_32: 5345252136930364229
+      obstacles_and_pickups_atlas_33: 6501823675896174968
+      obstacles_and_pickups_atlas_34: 5676924276191372972
+      obstacles_and_pickups_atlas_35: -6650716568324277724
+      obstacles_and_pickups_atlas_36: 3837385043894143829
+      obstacles_and_pickups_atlas_37: -6436683884005894498
+      obstacles_and_pickups_atlas_38: -2904971821928639398
+      obstacles_and_pickups_atlas_39: -7245732410475346664
+      obstacles_and_pickups_atlas_4: -4902982054316185753
+      obstacles_and_pickups_atlas_40: -8428750334301506106
+      obstacles_and_pickups_atlas_41: 4988082543672216189
+      obstacles_and_pickups_atlas_42: -1714797138504895731
+      obstacles_and_pickups_atlas_43: -3477498962442728300
+      obstacles_and_pickups_atlas_44: -379419728409755864
+      obstacles_and_pickups_atlas_45: -4697916602052546185
+      obstacles_and_pickups_atlas_46: 1271039999963413637
+      obstacles_and_pickups_atlas_47: -5088427942279638284
+      obstacles_and_pickups_atlas_48: 7184473121412273786
+      obstacles_and_pickups_atlas_49: -936185631490609911
+      obstacles_and_pickups_atlas_5: 6095140532944317687
+      obstacles_and_pickups_atlas_50: -7047925300125311696
+      obstacles_and_pickups_atlas_51: -4824333014865191208
+      obstacles_and_pickups_atlas_52: -4386729321429504727
+      obstacles_and_pickups_atlas_53: -386539452352159703
+      obstacles_and_pickups_atlas_54: -2476814651380780194
+      obstacles_and_pickups_atlas_55: 7640496415403894238
+      obstacles_and_pickups_atlas_56: -1007797499426591735
+      obstacles_and_pickups_atlas_57: 5496167210636407191
+      obstacles_and_pickups_atlas_58: -5596614158269656811
+      obstacles_and_pickups_atlas_59: -1644571155673503271
+      obstacles_and_pickups_atlas_6: -5226650990961528920
+      obstacles_and_pickups_atlas_60: -7351209870016362457
+      obstacles_and_pickups_atlas_61: -1010736506403590412
+      obstacles_and_pickups_atlas_62: -4384787514682879850
+      obstacles_and_pickups_atlas_63: -4334993864861208211
+      obstacles_and_pickups_atlas_64: 4624723724389473933
+      obstacles_and_pickups_atlas_65: 1500188550532619361
+      obstacles_and_pickups_atlas_66: 3413829233204757940
+      obstacles_and_pickups_atlas_67: -2839140993820848533
+      obstacles_and_pickups_atlas_68: -1397496504978303930
+      obstacles_and_pickups_atlas_69: 1093603790501334367
+      obstacles_and_pickups_atlas_7: -8807054503503141759
+      obstacles_and_pickups_atlas_70: 4998203392514483334
+      obstacles_and_pickups_atlas_71: 9039721787369665318
+      obstacles_and_pickups_atlas_72: 2595082634583162833
+      obstacles_and_pickups_atlas_73: 7332785934019083777
+      obstacles_and_pickups_atlas_74: -7686455751955357509
+      obstacles_and_pickups_atlas_75: -2987682541215169728
+      obstacles_and_pickups_atlas_76: -4981143644622245022
+      obstacles_and_pickups_atlas_77: 4627172229253056998
+      obstacles_and_pickups_atlas_78: 8182079775112167680
+      obstacles_and_pickups_atlas_79: -4799640479747498604
+      obstacles_and_pickups_atlas_8: -5468774471287394758
+      obstacles_and_pickups_atlas_80: -2981199544328473970
+      obstacles_and_pickups_atlas_81: 9014839778129555365
+      obstacles_and_pickups_atlas_82: -3305717762821011137
+      obstacles_and_pickups_atlas_83: -8587218103208958660
+      obstacles_and_pickups_atlas_84: -6313798249438070804
+      obstacles_and_pickups_atlas_85: -5465820938723009603
+      obstacles_and_pickups_atlas_86: 4989217520352178165
+      obstacles_and_pickups_atlas_87: -3798481748604215877
+      obstacles_and_pickups_atlas_88: -4448626839360396175
+      obstacles_and_pickups_atlas_89: 7973012056477075692
+      obstacles_and_pickups_atlas_9: 6231607412036441907
+      obstacles_and_pickups_atlas_90: -8262655997015287204
+      obstacles_and_pickups_atlas_91: -6553829532297832272
+      obstacles_and_pickups_atlas_92: 4302037252081695951
+      obstacles_and_pickups_atlas_93: 5744551269486483176
+      obstacles_and_pickups_atlas_94: -4362208073611147792
+      obstacles_and_pickups_atlas_95: 8073667873464663102
+      obstacles_and_pickups_atlas_96: 2740529525696084231
+      obstacles_and_pickups_atlas_97: -3531694863589048998
+      obstacles_and_pickups_atlas_98: -2662634611712286673
+      obstacles_and_pickups_atlas_99: 5654959627835075829
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

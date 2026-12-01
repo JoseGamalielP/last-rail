@@ -1,0 +1,86 @@
+scene	event
+MenuPrincipal	load; hp=100 fuel=68
+EstacionDelMercado	load; hp=100 fuel=68
+EstacionDelMercado	x=-5.15 stage=0 items=0 hp=100
+EstacionDelMercado	x=-5.77 stage=1 items=0 hp=100
+EstacionDelMercado	x=23.37 stage=1 items=1 hp=100
+EstacionDelMercado	damage x=47.81 y=-4.06 hp=92 nearest=Infectado dist=0.51
+EstacionDelMercado	x=62.89 stage=1 items=2 hp=100
+EstacionDelMercado	damage x=95.43 y=-4.34 hp=95 nearest= dist=-1.00
+EstacionDelMercado	damage x=96.34 y=-4.34 hp=90 nearest= dist=-1.00
+EstacionDelMercado	x=108.36 stage=2 items=3 hp=100
+EstacionDelMercado	damage x=96.56 y=-4.34 hp=95 nearest= dist=-1.00
+EstacionDelMercado	x=-5.49 stage=3 items=3 hp=100
+TrenFenix	load; hp=100 fuel=99.8914
+CamposDeTrigo	load; hp=100 fuel=87.8914
+CamposDeTrigo	x=3.80 stage=0 items=0 hp=100
+CamposDeTrigo	x=5.26 stage=1 items=0 hp=100
+CamposDeTrigo	x=44.70 stage=1 items=1 hp=100
+CamposDeTrigo	x=88.71 stage=1 items=2 hp=100
+CamposDeTrigo	damage x=110.56 y=-4.64 hp=92 nearest=Infectado del silo - refuerzo dist=0.94
+CamposDeTrigo	damage x=120.42 y=-4.60 hp=87 nearest=Infectado del silo dist=11.51
+CamposDeTrigo	x=129.48 stage=2 items=3 hp=100
+CamposDeTrigo	damage x=111.69 y=-5.33 hp=92 nearest=Infectado del silo dist=1.00
+CamposDeTrigo	damage x=60.43 y=-4.34 hp=92 nearest=Infectado del campo - refuerzo dist=0.96
+CamposDeTrigo	damage x=58.91 y=-4.34 hp=84 nearest=Infectado del campo dist=0.84
+CamposDeTrigo	x=7.23 stage=3 items=3 hp=84
+TrenFenix	load; hp=84 fuel=96.86644
+BarrioDeHardware	load; hp=100 fuel=84.86644
+BarrioDeHardware	x=3.80 stage=0 items=0 hp=100
+BarrioDeHardware	x=5.25 stage=1 items=0 hp=100
+BarrioDeHardware	x=44.64 stage=1 items=1 hp=100
+BarrioDeHardware	damage x=58.06 y=-4.34 hp=91 nearest=Bandido Cuervo - refuerzo dist=2.38
+BarrioDeHardware	x=96.81 stage=1 items=2 hp=100
+BarrioDeHardware	damage x=120.13 y=-4.11 hp=92 nearest=Infectado - refuerzo dist=0.70
+BarrioDeHardware	damage x=131.29 y=-3.34 hp=95 nearest=Mutante colosal dist=3.74
+BarrioDeHardware	damage x=133.64 y=-3.34 hp=82 nearest=Mutante colosal dist=0.96
+BarrioDeHardware	damage x=136.66 y=-3.34 hp=69 nearest=Mutante colosal dist=0.47
+BarrioDeHardware	x=141.00 stage=2 items=3 hp=69
+BarrioDeHardware	damage x=90.98 y=-5.33 hp=71 nearest=Infectado dist=1.02
+BarrioDeHardware	damage x=81.56 y=-5.33 hp=66 nearest= dist=-1.00
+BarrioDeHardware	x=7.41 stage=3 items=3 hp=66
+BarrioDeHardware	damage x=131.28 y=-3.34 hp=61 nearest= dist=-1.00
+TrenFenix	load; hp=71 fuel=95.45436
+EstacionCentral	load; hp=100 fuel=83.45436
+EstacionCentral	x=3.80 stage=0 items=0 hp=100
+EstacionCentral	x=5.26 stage=1 items=0 hp=100
+EstacionCentral	x=44.28 stage=1 items=1 hp=100
+EstacionCentral	damage x=105.09 y=-3.23 hp=89 nearest=Francotirador Cuervo dist=4.73
+EstacionCentral	x=105.70 stage=1 items=2 hp=100
+EstacionCentral	damage x=128.21 y=-3.34 hp=89 nearest=Francotirador Cuervo - refuerzo dist=3.17
+EstacionCentral	damage x=138.96 y=-4.33 hp=84 nearest=El Cuervo dist=23.54
+EstacionCentral	damage x=143.45 y=-4.33 hp=79 nearest=El Cuervo dist=19.05
+EstacionCentral	x=157.81 stage=2 items=3 hp=89
+EstacionCentral	damage x=140.55 y=-4.33 hp=84 nearest=El Cuervo dist=20.02
+EstacionCentral	damage x=95.09 y=-4.34 hp=89 nearest=Bandido Cuervo - refuerzo dist=26.64
+EstacionCentral	damage x=72.72 y=-5.33 hp=79 nearest=Bandido Cuervo - refuerzo dist=3.08
+EstacionCentral	damage x=68.25 y=-5.33 hp=69 nearest=Bandido Cuervo dist=0.88
+EstacionCentral	x=6.78 stage=3 items=3 hp=69
+EstacionCentral	damage x=138.96 y=-4.33 hp=64 nearest=El Cuervo dist=21.61
+EstacionCentral	damage x=142.38 y=-4.33 hp=59 nearest=El Cuervo dist=18.19
+EstacionCentral	damage x=156.14 y=-4.33 hp=44 nearest=El Cuervo dist=3.64
+TrenFenix	load; hp=54 fuel=82.43628
+EstacionGenesis	load; hp=100 fuel=70.43628
+EstacionGenesis	x=3.80 stage=0 items=0 hp=100
+EstacionGenesis	x=4.74 stage=1 items=0 hp=100
+EstacionGenesis	x=57.08 stage=1 items=1 hp=100
+EstacionGenesis	damage x=80.82 y=-4.34 hp=95 nearest=Esporeador - refuerzo dist=7.71
+EstacionGenesis	damage x=105.88 y=-3.34 hp=86 nearest=Infectado dist=0.97
+EstacionGenesis	x=113.86 stage=1 items=2 hp=86
+EstacionGenesis	damage x=140.53 y=-4.60 hp=91 nearest=Infectado - refuerzo dist=0.99
+EstacionGenesis	damage x=141.16 y=-5.34 hp=86 nearest=Infectado - refuerzo dist=0.44
+EstacionGenesis	damage x=150.99 y=-5.34 hp=71 nearest=Mutante colosal dist=1.04
+EstacionGenesis	damage x=153.98 y=-5.33 hp=66 nearest=Mutante colosal dist=0.48
+EstacionGenesis	x=169.07 stage=2 items=3 hp=66
+EstacionGenesis	damage x=142.86 y=-5.33 hp=61 nearest=Infectado del núcleo dist=36.83
+EstacionGenesis	damage x=82.53 y=-4.34 hp=66 nearest=Esporeador - refuerzo dist=9.31
+EstacionGenesis	damage x=75.46 y=-4.34 hp=55 nearest=Esporeador - refuerzo dist=0.97
+EstacionGenesis	damage x=73.57 y=-4.34 hp=44 nearest=Esporeador dist=0.90
+EstacionGenesis	damage x=70.70 y=-4.34 hp=33 nearest=Esporeador dist=0.44
+EstacionGenesis	x=7.43 stage=3 items=3 hp=33
+EstacionGenesis	damage x=80.81 y=-4.34 hp=28 nearest=Infectado del núcleo dist=98.86
+EstacionGenesis	damage x=141.16 y=-5.34 hp=23 nearest=Infectado del núcleo dist=38.52
+EstacionGenesis	damage x=153.65 y=-5.33 hp=18 nearest=Infectado del núcleo dist=26.04
+EstacionGenesis	damage x=185.40 y=-4.34 hp=13 nearest= dist=-1.00
+EstacionGenesis	ending=1
+EstacionGenesis	exit=0

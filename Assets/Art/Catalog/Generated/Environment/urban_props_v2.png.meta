@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: b689136502a289f4abd89f10569c245b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2644160977004510132
+    second: urban_props_v2_0
+  - first:
+      213: 5181688095938616048
+    second: urban_props_v2_1
+  - first:
+      213: 1393528520733782707
+    second: urban_props_v2_2
+  - first:
+      213: -2855573381118034691
+    second: urban_props_v2_3
+  - first:
+      213: -4731776379835909725
+    second: urban_props_v2_4
+  - first:
+      213: -148059024451844177
+    second: urban_props_v2_5
+  - first:
+      213: -475242481335922888
+    second: urban_props_v2_6
+  - first:
+      213: 2291623554452586748
+    second: urban_props_v2_7
+  - first:
+      213: 6000281376079522169
+    second: urban_props_v2_8
+  - first:
+      213: -4282403359985584261
+    second: urban_props_v2_9
+  - first:
+      213: -1650002031932905977
+    second: urban_props_v2_10
+  - first:
+      213: -1412055830534098961
+    second: urban_props_v2_11
+  - first:
+      213: 5117287468390811210
+    second: urban_props_v2_12
+  - first:
+      213: 1055351735911225320
+    second: urban_props_v2_13
+  - first:
+      213: -2797072355066204217
+    second: urban_props_v2_14
+  - first:
+      213: -5233429755637637635
+    second: urban_props_v2_15
+  - first:
+      213: -2964348890806909343
+    second: urban_props_v2_16
+  - first:
+      213: 5167811738366950397
+    second: urban_props_v2_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: urban_props_v2_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 915
+        width: 226
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4442bcc99d0e4bd0800000000000000
+      internalID: -2644160977004510132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_1
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1213
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa9a479edd09e740800000000000000
+      internalID: 5181688095938616048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_2
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 939
+        width: 326
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b276be6ecec65310800000000000000
+      internalID: 1393528520733782707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_3
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 624
+        width: 339
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcf56ca327fe58d0800000000000000
+      internalID: -2855573381118034691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_4
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 942
+        width: 176
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9fb4bd37a555eb0800000000000000
+      internalID: -4731776379835909725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_5
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 915
+        width: 308
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7c1c90a1df1fdf0800000000000000
+      internalID: -148059024451844177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 604
+        width: 319
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f0ccd2b799769f0800000000000000
+      internalID: -475242481335922888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_7
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 628
+        width: 243
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf080123b7b7dcf10800000000000000
+      internalID: 2291623554452586748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_8
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 622
+        width: 278
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979ac95ee18454350800000000000000
+      internalID: 6000281376079522169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_9
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 345
+        width: 274
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77be1f45d8d194c0800000000000000
+      internalID: -4282403359985584261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_10
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 578
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70667ffd4e30a19e0800000000000000
+      internalID: -1650002031932905977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_11
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 339
+        width: 315
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefeef914be576ce0800000000000000
+      internalID: -1412055830534098961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_12
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 330
+        width: 297
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a460ef607d1440740800000000000000
+      internalID: 5117287468390811210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_13
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 296
+        width: 214
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e79414ffcc55ae00800000000000000
+      internalID: 1055351735911225320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 21
+        width: 300
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfa639338dce29d0800000000000000
+      internalID: -2797072355066204217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_15
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 13
+        width: 260
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd524a7d5f1f57b0800000000000000
+      internalID: -5233429755637637635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_16
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 28
+        width: 312
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166812db3648cd6d0800000000000000
+      internalID: -2964348890806909343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urban_props_v2_17
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 25
+        width: 283
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbb4735561c7b740800000000000000
+      internalID: 5167811738366950397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      urban_props_v2_0: -2644160977004510132
+      urban_props_v2_1: 5181688095938616048
+      urban_props_v2_10: -1650002031932905977
+      urban_props_v2_11: -1412055830534098961
+      urban_props_v2_12: 5117287468390811210
+      urban_props_v2_13: 1055351735911225320
+      urban_props_v2_14: -2797072355066204217
+      urban_props_v2_15: -5233429755637637635
+      urban_props_v2_16: -2964348890806909343
+      urban_props_v2_17: 5167811738366950397
+      urban_props_v2_2: 1393528520733782707
+      urban_props_v2_3: -2855573381118034691
+      urban_props_v2_4: -4731776379835909725
+      urban_props_v2_5: -148059024451844177
+      urban_props_v2_6: -475242481335922888
+      urban_props_v2_7: 2291623554452586748
+      urban_props_v2_8: 6000281376079522169
+      urban_props_v2_9: -4282403359985584261
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

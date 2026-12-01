@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: 555e7c7126423524eb7cc21476978421
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7406625489207218012
+    second: fuel_bottle_unlit_0
+  - first:
+      213: 5374596417772406878
+    second: fuel_bottle_unlit_1
+  - first:
+      213: 7578703914720499533
+    second: fuel_bottle_unlit_2
+  - first:
+      213: 871931913356692134
+    second: fuel_bottle_unlit_3
+  - first:
+      213: -3572654828238841770
+    second: fuel_bottle_unlit_4
+  - first:
+      213: 3528242772981553538
+    second: fuel_bottle_unlit_5
+  - first:
+      213: 2040735498001440550
+    second: fuel_bottle_unlit_6
+  - first:
+      213: 4114845759857726609
+    second: fuel_bottle_unlit_7
+  - first:
+      213: -4113929609120632367
+    second: fuel_bottle_unlit_8
+  - first:
+      213: -1272664317240415012
+    second: fuel_bottle_unlit_9
+  - first:
+      213: -1360501447239419742
+    second: fuel_bottle_unlit_10
+  - first:
+      213: 2706956013046215093
+    second: fuel_bottle_unlit_11
+  - first:
+      213: -8616197364470628288
+    second: fuel_bottle_unlit_12
+  - first:
+      213: -2041844365658980360
+    second: fuel_bottle_unlit_13
+  - first:
+      213: 8136296247029005345
+    second: fuel_bottle_unlit_14
+  - first:
+      213: 6165963069326270997
+    second: fuel_bottle_unlit_15
+  - first:
+      213: -6329583479627238150
+    second: fuel_bottle_unlit_16
+  - first:
+      213: 3995220137580660834
+    second: fuel_bottle_unlit_17
+  - first:
+      213: -5644652268183309799
+    second: fuel_bottle_unlit_18
+  - first:
+      213: -5979026627220041187
+    second: fuel_bottle_unlit_19
+  - first:
+      213: 4080771579489843865
+    second: fuel_bottle_unlit_20
+  - first:
+      213: 1870347980457073974
+    second: fuel_bottle_unlit_21
+  - first:
+      213: 2486976364007956508
+    second: fuel_bottle_unlit_22
+  - first:
+      213: -5526459599787793289
+    second: fuel_bottle_unlit_23
+  - first:
+      213: -836155815568505767
+    second: fuel_bottle_unlit_24
+  - first:
+      213: 1688647816628697419
+    second: fuel_bottle_unlit_25
+  - first:
+      213: -2755045070195372905
+    second: fuel_bottle_unlit_26
+  - first:
+      213: 941221420164386380
+    second: fuel_bottle_unlit_27
+  - first:
+      213: -2630139001130255977
+    second: fuel_bottle_unlit_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_0
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1213
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fcc84f3ae99c660800000000000000
+      internalID: 7406625489207218012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_1
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1195
+        width: 117
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58496457f6669a40800000000000000
+      internalID: 5374596417772406878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 931
+        width: 257
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4717c68e07fc2960800000000000000
+      internalID: 7578703914720499533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_3
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 0
+        width: 1002
+        height: 1168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aac3fb9479b91c00800000000000000
+      internalID: 871931913356692134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_4
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 855
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6585db9cc516b6ec0800000000000000
+      internalID: -3572654828238841770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_5
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 794
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28997eccb16d6f030800000000000000
+      internalID: 3528242772981553538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_6
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 795
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fd7e68f16225c10800000000000000
+      internalID: 2040735498001440550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 636
+        width: 226
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19497ddca6eda1930800000000000000
+      internalID: 4114845759857726609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_8
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 708
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1376921d268e6c0800000000000000
+      internalID: -4113929609120632367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_9
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 531
+        width: 131
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdce19cdb86965ee0800000000000000
+      internalID: -1272664317240415012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_10
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 513
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8b3e854278e1de0800000000000000
+      internalID: -1360501447239419742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_11
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 550
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b13a3cd62a019520800000000000000
+      internalID: 2706956013046215093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_12
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 568
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0404218c52e1d6880800000000000000
+      internalID: -8616197364470628288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_13
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 555
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff734a1e59e9a3e0800000000000000
+      internalID: -2041844365658980360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_14
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 486
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cf187245ee9e070800000000000000
+      internalID: 8136296247029005345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_15
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 248
+        width: 182
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512ae5d2eb6e19550800000000000000
+      internalID: 6165963069326270997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_16
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 463
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af433a06c5dc828a0800000000000000
+      internalID: -6329583479627238150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_17
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 463
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2688bfb2c8fd17730800000000000000
+      internalID: 3995220137580660834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_18
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 473
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912b4523baa2aa1b0800000000000000
+      internalID: -5644652268183309799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_19
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 335
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1292f5f5fa360da0800000000000000
+      internalID: -5979026627220041187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_20
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 332
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a70057120d1a830800000000000000
+      internalID: 4080771579489843865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_21
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 244
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d5385249fc4f910800000000000000
+      internalID: 1870347980457073974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_22
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 206
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10ac7593d3838220800000000000000
+      internalID: 2486976364007956508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_23
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 176
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774e91146421e43b0800000000000000
+      internalID: -5526459599787793289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_24
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 183
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954892447b06564f0800000000000000
+      internalID: -836155815568505767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_25
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 17
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4974ec0e384f6710800000000000000
+      internalID: 1688647816628697419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_26
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 15
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c40d20b1d14c9d0800000000000000
+      internalID: -2755045070195372905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_27
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 13
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e03e315e3ef0d00800000000000000
+      internalID: 941221420164386380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuel_bottle_unlit_28
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 8
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799fab7738edf7bd0800000000000000
+      internalID: -2630139001130255977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fuel_bottle_unlit_0: 7406625489207218012
+      fuel_bottle_unlit_1: 5374596417772406878
+      fuel_bottle_unlit_10: -1360501447239419742
+      fuel_bottle_unlit_11: 2706956013046215093
+      fuel_bottle_unlit_12: -8616197364470628288
+      fuel_bottle_unlit_13: -2041844365658980360
+      fuel_bottle_unlit_14: 8136296247029005345
+      fuel_bottle_unlit_15: 6165963069326270997
+      fuel_bottle_unlit_16: -6329583479627238150
+      fuel_bottle_unlit_17: 3995220137580660834
+      fuel_bottle_unlit_18: -5644652268183309799
+      fuel_bottle_unlit_19: -5979026627220041187
+      fuel_bottle_unlit_2: 7578703914720499533
+      fuel_bottle_unlit_20: 4080771579489843865
+      fuel_bottle_unlit_21: 1870347980457073974
+      fuel_bottle_unlit_22: 2486976364007956508
+      fuel_bottle_unlit_23: -5526459599787793289
+      fuel_bottle_unlit_24: -836155815568505767
+      fuel_bottle_unlit_25: 1688647816628697419
+      fuel_bottle_unlit_26: -2755045070195372905
+      fuel_bottle_unlit_27: 941221420164386380
+      fuel_bottle_unlit_28: -2630139001130255977
+      fuel_bottle_unlit_3: 871931913356692134
+      fuel_bottle_unlit_4: -3572654828238841770
+      fuel_bottle_unlit_5: 3528242772981553538
+      fuel_bottle_unlit_6: 2040735498001440550
+      fuel_bottle_unlit_7: 4114845759857726609
+      fuel_bottle_unlit_8: -4113929609120632367
+      fuel_bottle_unlit_9: -1272664317240415012
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: 36bd48da9fb41a946818d6ef29642d7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4800361820121005184
+    second: marco_sheet_0
+  - first:
+      213: 946487765658175875
+    second: marco_sheet_1
+  - first:
+      213: 8011976195657231140
+    second: marco_sheet_2
+  - first:
+      213: -4197163710150281503
+    second: marco_sheet_3
+  - first:
+      213: 8343098911781585708
+    second: marco_sheet_4
+  - first:
+      213: 8776413137137730336
+    second: marco_sheet_5
+  - first:
+      213: -5079865546393845507
+    second: marco_sheet_6
+  - first:
+      213: -8218311657300218241
+    second: marco_sheet_7
+  - first:
+      213: -3824654178774939974
+    second: marco_sheet_8
+  - first:
+      213: 6518412716150352134
+    second: marco_sheet_9
+  - first:
+      213: 8245050933815064654
+    second: marco_sheet_10
+  - first:
+      213: 7907844644304112930
+    second: marco_sheet_11
+  - first:
+      213: 8689728779491180494
+    second: marco_sheet_12
+  - first:
+      213: -8624593696129550286
+    second: marco_sheet_13
+  - first:
+      213: -1677767491061019033
+    second: marco_sheet_14
+  - first:
+      213: 3829522791794092638
+    second: marco_sheet_15
+  - first:
+      213: 3774080949355950394
+    second: marco_sheet_16
+  - first:
+      213: 1464439501011509112
+    second: marco_sheet_17
+  - first:
+      213: 7230699671879310847
+    second: marco_sheet_18
+  - first:
+      213: 765715385086974208
+    second: marco_sheet_19
+  - first:
+      213: -8205946128841219523
+    second: marco_sheet_20
+  - first:
+      213: -5563405663462413891
+    second: marco_sheet_21
+  - first:
+      213: -7865504031157863166
+    second: marco_sheet_22
+  - first:
+      213: 2515595827508288986
+    second: marco_sheet_23
+  - first:
+      213: 8677245150519601065
+    second: marco_sheet_24
+  - first:
+      213: -7893978409250102466
+    second: marco_sheet_25
+  - first:
+      213: -1052500245842062351
+    second: marco_sheet_26
+  - first:
+      213: -4030336573971902748
+    second: marco_sheet_27
+  - first:
+      213: -9071883775742191260
+    second: marco_sheet_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: marco_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 185
+        width: 94
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0830756ab50b16db0800000000000000
+      internalID: -4800361820121005184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 373
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3890f40bb99922d00800000000000000
+      internalID: 946487765658175875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 367
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42be80396e1403f60800000000000000
+      internalID: 8011976195657231140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 361
+        width: 35
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6f458d7dda0c5c0800000000000000
+      internalID: -4197163710150281503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 174
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2380b2b144a8c370800000000000000
+      internalID: 8343098911781585708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 183
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0238a21bf351cc970800000000000000
+      internalID: 8776413137137730336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 169
+        width: 114
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df003782331b089b0800000000000000
+      internalID: -5079865546393845507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 190
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e2b251711b2fd80800000000000000
+      internalID: -8218311657300218241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 184
+        width: 113
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6086dc9491ceac0800000000000000
+      internalID: -3824654178774939974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 174
+        width: 91
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609e78d44dd067a50800000000000000
+      internalID: 6518412716150352134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 151
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48bc01e32e4c6270800000000000000
+      internalID: 8245050933815064654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 175
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22dc8b27ece4ebd60800000000000000
+      internalID: 7907844644304112930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 169
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf7f08e84e189870800000000000000
+      internalID: 8689728779491180494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 12
+        width: 120
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238ff1a7ab94f4880800000000000000
+      internalID: -8624593696129550286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 163
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e0c972b5f57b8e0800000000000000
+      internalID: -1677767491061019033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 13
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a262080b2352530800000000000000
+      internalID: 3829522791794092638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 13
+        width: 94
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a313ee3a0aa306430800000000000000
+      internalID: 3774080949355950394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 167
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f57dc97fbb25410800000000000000
+      internalID: 1464439501011509112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 12
+        width: 106
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd56ebaa0b985460800000000000000
+      internalID: 7230699671879310847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 157
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0091927f51e50aa00800000000000000
+      internalID: 765715385086974208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 148
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d326d68097f9e1e80800000000000000
+      internalID: -8205946128841219523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 138
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db92de77600dac2b0800000000000000
+      internalID: -5563405663462413891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 130
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dbe63c1cd18d290800000000000000
+      internalID: -7865504031157863166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 138
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add1611b31139e220800000000000000
+      internalID: 2515595827508288986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 143
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7a3b98d74cb6870800000000000000
+      internalID: 8677245150519601065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e336b0cf574f27290800000000000000
+      internalID: -7893978409250102466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f392905a94c461f0800000000000000
+      internalID: -1052500245842062351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 12
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eec3275d3e5118c0800000000000000
+      internalID: -4030336573971902748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 4
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469d14755c13a1280800000000000000
+      internalID: -9071883775742191260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      marco_sheet_0: -4800361820121005184
+      marco_sheet_1: 946487765658175875
+      marco_sheet_10: 8245050933815064654
+      marco_sheet_11: 7907844644304112930
+      marco_sheet_12: 8689728779491180494
+      marco_sheet_13: -8624593696129550286
+      marco_sheet_14: -1677767491061019033
+      marco_sheet_15: 3829522791794092638
+      marco_sheet_16: 3774080949355950394
+      marco_sheet_17: 1464439501011509112
+      marco_sheet_18: 7230699671879310847
+      marco_sheet_19: 765715385086974208
+      marco_sheet_2: 8011976195657231140
+      marco_sheet_20: -8205946128841219523
+      marco_sheet_21: -5563405663462413891
+      marco_sheet_22: -7865504031157863166
+      marco_sheet_23: 2515595827508288986
+      marco_sheet_24: 8677245150519601065
+      marco_sheet_25: -7893978409250102466
+      marco_sheet_26: -1052500245842062351
+      marco_sheet_27: -4030336573971902748
+      marco_sheet_28: -9071883775742191260
+      marco_sheet_3: -4197163710150281503
+      marco_sheet_4: 8343098911781585708
+      marco_sheet_5: 8776413137137730336
+      marco_sheet_6: -5079865546393845507
+      marco_sheet_7: -8218311657300218241
+      marco_sheet_8: -3824654178774939974
+      marco_sheet_9: 6518412716150352134
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

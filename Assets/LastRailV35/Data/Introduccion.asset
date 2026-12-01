@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5463d3f22a17833418b5cae915f1a480, type: 3}
+  m_Name: Introduccion
+  m_EditorClassIdentifier: Assembly-CSharp::CinematicSequence
+  slides:
+  - illustration: {fileID: 21300000, guid: a2531064b39d74f4ba222432023a67c4, type: 3}
+    title: 'LAST RAIL: The Final Journey'
+    subtitle: "El \xFAltimo viaje del Tren F\xE9nix."
+    narrative: "Entre ruinas y colonias aisladas, todav\xEDa existe una m\xE1quina
+      capaz de mantener viva la conexi\xF3n."
+    lettersPerSecond: 40
+    transition: 0.5
+    zoom: 0.018
+    imageOffset: {x: 0, y: 0}
+    headerOffset: {x: 0, y: 0}
+    panelOffset: {x: 0, y: 0}
+    logo: 1
+    map: 0
+  - illustration: {fileID: 21300000, guid: ec92792fae9b3ba498a3ff40805dc460, type: 3}
+    title: '2047: El colapso'
+    subtitle: "La ca\xEDda de la red el\xE9ctrica."
+    narrative: "A\xF1o 2047.\n\nEl colapso de la red el\xE9ctrica dej\xF3 a las ciudades
+      sin energ\xEDa y a las colonias completamente aisladas.\n\nEn poco tiempo,
+      las conexiones que manten\xEDan unido al mundo desaparecieron."
+    lettersPerSecond: 40
+    transition: 0.5
+    zoom: 0.018
+    imageOffset: {x: 0, y: 0}
+    headerOffset: {x: 0, y: 0}
+    panelOffset: {x: 0, y: 0}
+    logo: 1
+    map: 0
+  - illustration: {fileID: 21300000, guid: 840c3ce0a7791fc428c1a18264e52274, type: 3}
+    title: Un mundo dividido
+    subtitle: Supervivientes entre peligros.
+    narrative: "Las ciudades dejaron de ser seguras.\n\nLos supervivientes se refugiaron
+      en peque\xF1as colonias, mientras los infectados y otros peligros comenzaron
+      a dominar las calles.\n\nCada asentamiento tuvo que aprender a sobrevivir por
+      su cuenta."
+    lettersPerSecond: 40
+    transition: 0.5
+    zoom: 0.018
+    imageOffset: {x: 0, y: 0}
+    headerOffset: {x: 0, y: 0}
+    panelOffset: {x: 0, y: 0}
+    logo: 1
+    map: 0
+  - illustration: {fileID: 21300000, guid: d6ff3ea55b3009b43b8ce65af6b1b19b, type: 3}
+    title: "La \xFAltima conexi\xF3n"
+    subtitle: "Las v\xEDas que a\xFAn unen colonias."
+    narrative: "Sin electricidad y con las carreteras destruidas, las antiguas v\xEDas
+      ferroviarias adquirieron un nuevo prop\xF3sito.\n\nSe convirtieron en la \xFAltima
+      conexi\xF3n entre los asentamientos.\n\nSobre ellas todav\xEDa pod\xEDan viajar
+      los recursos, las noticias y la esperanza."
+    lettersPerSecond: 40
+    transition: 0.5
+    zoom: 0.018
+    imageOffset: {x: 0, y: 0}
+    headerOffset: {x: 0, y: 0}
+    panelOffset: {x: 0, y: 0}
+    logo: 1
+    map: 0
+  - illustration: {fileID: 21300000, guid: 1b7fead1d9fc41c48a091a1cee24e825, type: 3}
+    title: "El Tren F\xE9nix"
+    subtitle: "La base m\xF3vil de los supervivientes."
+    narrative: "Entre las ruinas todav\xEDa avanza el Tren F\xE9nix.\n\nUn convoy
+      adaptado para transportar alimentos, combustible, medicamentos y herramientas.\n\nM\xE1s
+      que un medio de transporte, se ha convertido en una base m\xF3vil y un refugio
+      para quienes todav\xEDa resisten."
+    lettersPerSecond: 40
+    transition: 0.5
+    zoom: 0.018
+    imageOffset: {x: 0, y: 0}
+    headerOffset: {x: 0, y: 0}
+    panelOffset: {x: 0, y: 0}
+    logo: 1
+    map: 0
+  - illustration: {fileID: 21300000, guid: 25ce98802735fab4cb1a643cee5b2568, type: 3}
+    title: Marco, el maquinista
+    subtitle: "El conductor del Tren F\xE9nix."
+    narrative: "Su maquinista es Marco.\n\nDurante los \xFAltimos tres a\xF1os ha
+      recorrido las antiguas v\xEDas, transportando suministros y ayudando a las
+      colonias.\n\nConoce cada ruido de la locomotora y sabe que detener el F\xE9nix
+      podr\xEDa significar perder la \xFAltima conexi\xF3n entre muchas personas."
+    lettersPerSecond: 40
+    transition: 0.5
+    zoom: 0.018
+    imageOffset: {x: 0, y: 0}
+    headerOffset: {x: 0, y: 0}
+    panelOffset: {x: 0, y: 0}
+    logo: 1
+    map: 0
+  - illustration: {fileID: 21300000, guid: 78d6341724b3f2d479e3ccbfd56287ad, type: 3}
+    title: "La ruta del F\xE9nix"
+    subtitle: "Cinco estaciones. Una \xFAltima esperanza."
+    narrative: "El camino del F\xE9nix atraviesa cinco estaciones.\n\nCada una conserva
+      recursos, peligros e historias de un mundo que intenta sobrevivir.\n\nMarco
+      deber\xE1 recorrerlas si quiere mantener el tren en marcha."
+    lettersPerSecond: 40
+    transition: 0.5
+    zoom: 0.018
+    imageOffset: {x: 0, y: 0}
+    headerOffset: {x: 0, y: 0}
+    panelOffset: {x: 0, y: 0}
+    logo: 1
+    map: 1
+  - illustration: {fileID: 21300000, guid: ed83a57c307aa7a48ab57eaf39e7d221, type: 3}
+    title: "Una misi\xF3n de supervivencia"
+    subtitle: 'La siguiente parada: Mercado.'
+    narrative: "Pero mantener el F\xE9nix en movimiento no es f\xE1cil.\n\nLas provisiones
+      disminuyen con cada viaje, el combustible se agota y las reparaciones son cada
+      vez m\xE1s necesarias.\n\nLa siguiente parada es la Estaci\xF3n del Mercado,
+      donde Marco espera encontrar los suministros que necesita para continuar."
+    lettersPerSecond: 40
+    transition: 0.5
+    zoom: 0.018
+    imageOffset: {x: 0, y: 0}
+    headerOffset: {x: 0, y: 0}
+    panelOffset: {x: 0, y: 0}
+    logo: 1
+    map: 0
+  - illustration: {fileID: 21300000, guid: 4c9ce2c8a39b9224195c48af3c5d8c7d, type: 3}
+    title: "Cap\xEDtulo I: Estaci\xF3n del Mercado"
+    subtitle: "Aqu\xED comienza el viaje."
+    narrative: "El Mercado alguna vez fue uno de los principales puntos de intercambio
+      entre las colonias.\n\nAhora sus calles permanecen en silencio y los peligros
+      se esconden entre los comercios abandonados.\n\nAll\xED, Marco encontrar\xE1
+      a Elena y comenzar\xE1 una misi\xF3n que cambiar\xE1 el rumbo de su viaje."
+    lettersPerSecond: 40
+    transition: 0.5
+    zoom: 0.018
+    imageOffset: {x: 0, y: 0}
+    headerOffset: {x: 0, y: 0}
+    panelOffset: {x: 0, y: 0}
+    logo: 1
+    map: 0
+  fade: 0.6

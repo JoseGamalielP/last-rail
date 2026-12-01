@@ -1,0 +1,36 @@
+6000.3.23f1
+OK Nueva partida abre 1/9; Anterior desactivado
+OK escritura progresiva activa
+OK raycast Continuar en (560.00, 80.67) → Continuar
+OK evento onClick recibido
+OK clic completa sin avanzar
+OK raycast Continuar en (560.00, 80.67) → Continuar
+OK evento onClick recibido
+OK clic avanza
+OK flecha izquierda retrocede
+OK Escape abre confirmación
+OK raycast Cancelar en (256.67, 217.67) → Cancelar
+OK evento onClick recibido
+OK clic cancela omisión
+OK contador y mapa 1
+OK contador y mapa 2
+OK transición en curso
+OK contador y mapa 3
+OK contador y mapa 4
+OK contador y mapa 5
+OK contador y mapa 6
+OK contador y mapa 7
+OK contador y mapa 8
+OK contador y mapa 9
+OK Comenzar exclusivo en 9/9
+OK raycast Comenzar en (560.00, 80.67) → Comenzar
+OK evento onClick recibido
+OK Comenzar carga Mercado con Marco
+OK Continuar restaura Mercado directamente
+OK confirmación de sobrescritura
+OK raycast Omitir en (182.67, 80.67) → Omitir
+OK evento onClick recibido
+OK clic Omitir
+OK raycast Confirmar en (383.33, 217.67) → Confirmar
+OK evento onClick recibido
+OK confirmar omisión carga Mercado

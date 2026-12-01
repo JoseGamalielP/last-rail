@@ -1,0 +1,5 @@
+scene	event
+MenuPrincipal	load; hp=100 fuel=68
+IntroduccionCinematica	load; hp=100 fuel=68
+IntroduccionCinematica	new game saved=True
+IntroduccionCinematica	exit=0

@@ -1,0 +1,4199 @@
+fileFormatVersion: 2
+guid: a25ae62149803ed4a9c4826e1d450a52
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2545454681393512304
+    second: crow_sniper_sheet_0
+  - first:
+      213: -5379301967676569540
+    second: crow_sniper_sheet_1
+  - first:
+      213: -9161905689618566959
+    second: crow_sniper_sheet_2
+  - first:
+      213: 2461731515027708896
+    second: crow_sniper_sheet_3
+  - first:
+      213: 6107668869940280699
+    second: crow_sniper_sheet_4
+  - first:
+      213: -5508181694656246168
+    second: crow_sniper_sheet_5
+  - first:
+      213: 2645543801992403501
+    second: crow_sniper_sheet_6
+  - first:
+      213: 2048143999716510789
+    second: crow_sniper_sheet_7
+  - first:
+      213: 3938692347712373099
+    second: crow_sniper_sheet_8
+  - first:
+      213: -8304754164260869540
+    second: crow_sniper_sheet_9
+  - first:
+      213: 6699563150195443502
+    second: crow_sniper_sheet_10
+  - first:
+      213: 1765273203589975274
+    second: crow_sniper_sheet_11
+  - first:
+      213: -6179459521122387720
+    second: crow_sniper_sheet_12
+  - first:
+      213: -6556697843029003867
+    second: crow_sniper_sheet_13
+  - first:
+      213: 5781179732154219202
+    second: crow_sniper_sheet_14
+  - first:
+      213: -4932258693371103795
+    second: crow_sniper_sheet_15
+  - first:
+      213: 1367662520777291488
+    second: crow_sniper_sheet_16
+  - first:
+      213: 4566954221090590919
+    second: crow_sniper_sheet_17
+  - first:
+      213: -6766436737971637017
+    second: crow_sniper_sheet_18
+  - first:
+      213: 4060456844000797826
+    second: crow_sniper_sheet_19
+  - first:
+      213: -7056737503053362641
+    second: crow_sniper_sheet_20
+  - first:
+      213: 352201409627840733
+    second: crow_sniper_sheet_21
+  - first:
+      213: -591279096760342446
+    second: crow_sniper_sheet_22
+  - first:
+      213: -4564854928895845649
+    second: crow_sniper_sheet_23
+  - first:
+      213: -6466184922002925034
+    second: crow_sniper_sheet_24
+  - first:
+      213: 5307322887769639413
+    second: crow_sniper_sheet_25
+  - first:
+      213: 6861636660169891959
+    second: crow_sniper_sheet_26
+  - first:
+      213: 5765271075928459222
+    second: crow_sniper_sheet_27
+  - first:
+      213: 511715897840720063
+    second: crow_sniper_sheet_28
+  - first:
+      213: 2605448566870454825
+    second: crow_sniper_sheet_29
+  - first:
+      213: 4454407370080757835
+    second: crow_sniper_sheet_30
+  - first:
+      213: 5852189520381050776
+    second: crow_sniper_sheet_31
+  - first:
+      213: -3936788626998424659
+    second: crow_sniper_sheet_32
+  - first:
+      213: -3688315972730276883
+    second: crow_sniper_sheet_33
+  - first:
+      213: 2338648932087505196
+    second: crow_sniper_sheet_34
+  - first:
+      213: 4969788805584656888
+    second: crow_sniper_sheet_35
+  - first:
+      213: -887314353832106455
+    second: crow_sniper_sheet_36
+  - first:
+      213: -413474038242667600
+    second: crow_sniper_sheet_37
+  - first:
+      213: 8224013243931105647
+    second: crow_sniper_sheet_38
+  - first:
+      213: -5537453429296289652
+    second: crow_sniper_sheet_39
+  - first:
+      213: -5697545467733363300
+    second: crow_sniper_sheet_40
+  - first:
+      213: -1957711770299036904
+    second: crow_sniper_sheet_41
+  - first:
+      213: -3762004440280007008
+    second: crow_sniper_sheet_42
+  - first:
+      213: -4528929213989037065
+    second: crow_sniper_sheet_43
+  - first:
+      213: -6638956662136422156
+    second: crow_sniper_sheet_44
+  - first:
+      213: 4371637355810064784
+    second: crow_sniper_sheet_45
+  - first:
+      213: 7901189961161681216
+    second: crow_sniper_sheet_46
+  - first:
+      213: 5802394442277260741
+    second: crow_sniper_sheet_47
+  - first:
+      213: 5991041490248632777
+    second: crow_sniper_sheet_48
+  - first:
+      213: 3089495219229302022
+    second: crow_sniper_sheet_49
+  - first:
+      213: -8145417294163419093
+    second: crow_sniper_sheet_50
+  - first:
+      213: 5967605680771600140
+    second: crow_sniper_sheet_51
+  - first:
+      213: 8118476220642409131
+    second: crow_sniper_sheet_52
+  - first:
+      213: 3805009124412078502
+    second: crow_sniper_sheet_53
+  - first:
+      213: 3578346870661721868
+    second: crow_sniper_sheet_54
+  - first:
+      213: 7577082948234127933
+    second: crow_sniper_sheet_55
+  - first:
+      213: -4359085587211845949
+    second: crow_sniper_sheet_56
+  - first:
+      213: 3523268879281840108
+    second: crow_sniper_sheet_57
+  - first:
+      213: 9073107032192083457
+    second: crow_sniper_sheet_58
+  - first:
+      213: -3042458520670250667
+    second: crow_sniper_sheet_59
+  - first:
+      213: 7477176166192107695
+    second: crow_sniper_sheet_60
+  - first:
+      213: 4397622102980582094
+    second: crow_sniper_sheet_61
+  - first:
+      213: -7744714584315042761
+    second: crow_sniper_sheet_62
+  - first:
+      213: 2194663039949428705
+    second: crow_sniper_sheet_63
+  - first:
+      213: 893515550870830735
+    second: crow_sniper_sheet_64
+  - first:
+      213: 3954504551885450436
+    second: crow_sniper_sheet_65
+  - first:
+      213: -1023478938174037587
+    second: crow_sniper_sheet_66
+  - first:
+      213: -8681120210282555488
+    second: crow_sniper_sheet_67
+  - first:
+      213: 2055761252727501811
+    second: crow_sniper_sheet_68
+  - first:
+      213: 7510309735931860149
+    second: crow_sniper_sheet_69
+  - first:
+      213: -3415340219574908895
+    second: crow_sniper_sheet_70
+  - first:
+      213: -3786167240469983154
+    second: crow_sniper_sheet_71
+  - first:
+      213: 8420241009505916931
+    second: crow_sniper_sheet_72
+  - first:
+      213: -4277376650660247436
+    second: crow_sniper_sheet_73
+  - first:
+      213: 4093939487968939100
+    second: crow_sniper_sheet_74
+  - first:
+      213: -311690164022021853
+    second: crow_sniper_sheet_75
+  - first:
+      213: -3898312495733832421
+    second: crow_sniper_sheet_76
+  - first:
+      213: 3719846633624845605
+    second: crow_sniper_sheet_77
+  - first:
+      213: 5740607773638192355
+    second: crow_sniper_sheet_78
+  - first:
+      213: -2273595409845027754
+    second: crow_sniper_sheet_79
+  - first:
+      213: 5577140268113345783
+    second: crow_sniper_sheet_80
+  - first:
+      213: 6206277125637175062
+    second: crow_sniper_sheet_81
+  - first:
+      213: -2430166839573411221
+    second: crow_sniper_sheet_82
+  - first:
+      213: 2257754102382166921
+    second: crow_sniper_sheet_83
+  - first:
+      213: -1070994545090454904
+    second: crow_sniper_sheet_84
+  - first:
+      213: 7333535399342249736
+    second: crow_sniper_sheet_85
+  - first:
+      213: -4990261714852320664
+    second: crow_sniper_sheet_86
+  - first:
+      213: 8263704819333932860
+    second: crow_sniper_sheet_87
+  - first:
+      213: -957291487984002931
+    second: crow_sniper_sheet_88
+  - first:
+      213: -2209374022618925549
+    second: crow_sniper_sheet_89
+  - first:
+      213: 7712405959855500356
+    second: crow_sniper_sheet_90
+  - first:
+      213: 7893215192406241207
+    second: crow_sniper_sheet_91
+  - first:
+      213: 3036704021932990985
+    second: crow_sniper_sheet_92
+  - first:
+      213: 4958935901135286693
+    second: crow_sniper_sheet_93
+  - first:
+      213: -8618621220157110712
+    second: crow_sniper_sheet_94
+  - first:
+      213: 2154075130016928362
+    second: crow_sniper_sheet_95
+  - first:
+      213: 5390508827831284275
+    second: crow_sniper_sheet_96
+  - first:
+      213: 30272104216977620
+    second: crow_sniper_sheet_97
+  - first:
+      213: 466643059863651972
+    second: crow_sniper_sheet_98
+  - first:
+      213: 3587158160583545391
+    second: crow_sniper_sheet_99
+  - first:
+      213: -8520393007382535251
+    second: crow_sniper_sheet_100
+  - first:
+      213: 2343298284255518088
+    second: crow_sniper_sheet_101
+  - first:
+      213: -2924207815193449240
+    second: crow_sniper_sheet_102
+  - first:
+      213: -8498049736457820925
+    second: crow_sniper_sheet_103
+  - first:
+      213: 299021327637233299
+    second: crow_sniper_sheet_104
+  - first:
+      213: -1264695915301042557
+    second: crow_sniper_sheet_105
+  - first:
+      213: -6636048153615156910
+    second: crow_sniper_sheet_106
+  - first:
+      213: 2109847888255110297
+    second: crow_sniper_sheet_107
+  - first:
+      213: 7469456384713943260
+    second: crow_sniper_sheet_108
+  - first:
+      213: -9184602330702129999
+    second: crow_sniper_sheet_109
+  - first:
+      213: -1937859042617376414
+    second: crow_sniper_sheet_110
+  - first:
+      213: 998019868092656083
+    second: crow_sniper_sheet_111
+  - first:
+      213: -2265460800902183626
+    second: crow_sniper_sheet_112
+  - first:
+      213: -6186941722808314796
+    second: crow_sniper_sheet_113
+  - first:
+      213: -2378084283673544337
+    second: crow_sniper_sheet_114
+  - first:
+      213: 7352117880375602438
+    second: crow_sniper_sheet_115
+  - first:
+      213: -9222822206974175828
+    second: crow_sniper_sheet_116
+  - first:
+      213: 5038988093646811242
+    second: crow_sniper_sheet_117
+  - first:
+      213: 7156398982030799957
+    second: crow_sniper_sheet_118
+  - first:
+      213: -5880080700953190921
+    second: crow_sniper_sheet_119
+  - first:
+      213: -62146226315076774
+    second: crow_sniper_sheet_120
+  - first:
+      213: -3723088873850930452
+    second: crow_sniper_sheet_121
+  - first:
+      213: -7101290249640299079
+    second: crow_sniper_sheet_122
+  - first:
+      213: -4601758081508468308
+    second: crow_sniper_sheet_123
+  - first:
+      213: 7274416627893002525
+    second: crow_sniper_sheet_124
+  - first:
+      213: -6631614097156801831
+    second: crow_sniper_sheet_125
+  - first:
+      213: 968785982259502173
+    second: crow_sniper_sheet_126
+  - first:
+      213: -8410422022589529820
+    second: crow_sniper_sheet_127
+  - first:
+      213: -3704147656700297311
+    second: crow_sniper_sheet_128
+  - first:
+      213: -6361214774057230698
+    second: crow_sniper_sheet_129
+  - first:
+      213: 4999316213368061870
+    second: crow_sniper_sheet_130
+  - first:
+      213: -2229475558659087074
+    second: crow_sniper_sheet_131
+  - first:
+      213: 3145084631131362810
+    second: crow_sniper_sheet_132
+  - first:
+      213: -8910733662940264433
+    second: crow_sniper_sheet_133
+  - first:
+      213: -1813130004026867704
+    second: crow_sniper_sheet_134
+  - first:
+      213: -4643128964440506707
+    second: crow_sniper_sheet_135
+  - first:
+      213: -256216656712477983
+    second: crow_sniper_sheet_136
+  - first:
+      213: 3686573762223696276
+    second: crow_sniper_sheet_137
+  - first:
+      213: -6057655681202110252
+    second: crow_sniper_sheet_138
+  - first:
+      213: -6479085778339867219
+    second: crow_sniper_sheet_139
+  - first:
+      213: -4162878641232104178
+    second: crow_sniper_sheet_140
+  - first:
+      213: -4865132458440878681
+    second: crow_sniper_sheet_141
+  - first:
+      213: 7806564423786461993
+    second: crow_sniper_sheet_142
+  - first:
+      213: 3216778472619279120
+    second: crow_sniper_sheet_143
+  - first:
+      213: 637792668457463518
+    second: crow_sniper_sheet_144
+  - first:
+      213: -5538032285196856090
+    second: crow_sniper_sheet_145
+  - first:
+      213: 6966645724484809471
+    second: crow_sniper_sheet_146
+  - first:
+      213: 4121696774896261944
+    second: crow_sniper_sheet_147
+  - first:
+      213: 3372796434433174666
+    second: crow_sniper_sheet_148
+  - first:
+      213: -7544059482802522716
+    second: crow_sniper_sheet_149
+  - first:
+      213: 3698457770554909023
+    second: crow_sniper_sheet_150
+  - first:
+      213: -8800193077942579597
+    second: crow_sniper_sheet_151
+  - first:
+      213: -6651032862950505860
+    second: crow_sniper_sheet_152
+  - first:
+      213: -7907045059990369154
+    second: crow_sniper_sheet_153
+  - first:
+      213: -3072901677831300290
+    second: crow_sniper_sheet_154
+  - first:
+      213: 6404407921017249086
+    second: crow_sniper_sheet_155
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crow_sniper_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 390
+        height: 479
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fb05cdb85435320800000000000000
+      internalID: 2545454681393512304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 873
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3804157c51e855b0800000000000000
+      internalID: -5379301967676569540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 0
+        width: 967
+        height: 887
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0b7a0315f5ad080800000000000000
+      internalID: -9161905689618566959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 827
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb5c9525c3d92220800000000000000
+      internalID: 2461731515027708896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 860
+        width: 46
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d70863a7cc2c450800000000000000
+      internalID: 6107668869940280699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 698
+        width: 84
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e84bbaee10f83b0800000000000000
+      internalID: -5508181694656246168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 259
+        width: 450
+        height: 628
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a5e7b321cd6b420800000000000000
+      internalID: 2645543801992403501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 877
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c43ffbd187c6c10800000000000000
+      internalID: 2048143999716510789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 870
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6102f872db09a630800000000000000
+      internalID: 3938692347712373099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 773
+        width: 49
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ae84c86169fbc80800000000000000
+      internalID: -8304754164260869540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 751
+        width: 13
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2742b57031a9fc50800000000000000
+      internalID: 6699563150195443502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 829
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec0f7730a28f7810800000000000000
+      internalID: 1765273203589975274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 771
+        width: 35
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f838934e462e3aa0800000000000000
+      internalID: -6179459521122387720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 785
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1bfa6fc0ee105a0800000000000000
+      internalID: -6556697843029003867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 854
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca7dbd1650ea3050800000000000000
+      internalID: 5781179732154219202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 817
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc57841c9d81d8bb0800000000000000
+      internalID: -4932258693371103795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 858
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6bb8301d9eaf210800000000000000
+      internalID: 1367662520777291488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 813
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c05395daa4116f30800000000000000
+      internalID: 4566954221090590919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 856
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e43c0e03a9c812a0800000000000000
+      internalID: -6766436737971637017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 850
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284a8748cf3a95830800000000000000
+      internalID: 4060456844000797826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 774
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ac35111ae611e90800000000000000
+      internalID: -7056737503053362641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 771
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd06246e05543e400800000000000000
+      internalID: 352201409627840733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 799
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2586c725bca5bc7f0800000000000000
+      internalID: -591279096760342446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 838
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fead8f7b0a066a0c0800000000000000
+      internalID: -4564854928895845649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 821
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a5700a21f7346a0800000000000000
+      internalID: -6466184922002925034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 771
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f94fc90c0667a940800000000000000
+      internalID: 5307322887769639413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 777
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770693b103e693f50800000000000000
+      internalID: 6861636660169891959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 755
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7cc827f7b520050800000000000000
+      internalID: 5765271075928459222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 759
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb857bcd5eaf91700800000000000000
+      internalID: 511715897840720063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 739
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9223dd4daa9682420800000000000000
+      internalID: 2605448566870454825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 756
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48ab8217eb31dd30800000000000000
+      internalID: 4454407370080757835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 721
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f7390dc57273150800000000000000
+      internalID: 5852189520381050776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 729
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab06fb0a97bd59c0800000000000000
+      internalID: -3936788626998424659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 731
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de333021a2870dcc0800000000000000
+      internalID: -3688315972730276883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 729
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c212c6320dc847020800000000000000
+      internalID: 2338648932087505196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 707
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9169d669c38f440800000000000000
+      internalID: 4969788805584656888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 709
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9266bbfdb40afa3f0800000000000000
+      internalID: -887314353832106455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 700
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b313ba8d8b034af0800000000000000
+      internalID: -413474038242667600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 709
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f691f900970912270800000000000000
+      internalID: 8224013243931105647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 699
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88a68ad1730723b0800000000000000
+      internalID: -5537453429296289652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 690
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95bd1085904ee0b0800000000000000
+      internalID: -5697545467733363300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 686
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b89be648fc4d4e0800000000000000
+      internalID: -1957711770299036904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 660
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aefaadb4ecaacbc0800000000000000
+      internalID: -3762004440280007008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 664
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb5b4b00e20621c0800000000000000
+      internalID: -4528929213989037065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 692
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0452a2710bdd3a0800000000000000
+      internalID: -6638956662136422156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 659
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09903ef530d2bac30800000000000000
+      internalID: 4371637355810064784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 662
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049ace9486aa6ad60800000000000000
+      internalID: 7901189961161681216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 667
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd03aab00f368050800000000000000
+      internalID: 5802394442277260741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 644
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c985e45e74742350800000000000000
+      internalID: 5991041490248632777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 642
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d1e65788710ea20800000000000000
+      internalID: 3089495219229302022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 628
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20e012902aa5fe80800000000000000
+      internalID: -8145417294163419093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 656
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f8ef9bfb131d250800000000000000
+      internalID: 5967605680771600140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 635
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baab8d0fb1f9aa070800000000000000
+      internalID: 8118476220642409131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 634
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9b3bb83ab1ec430800000000000000
+      internalID: 3805009124412078502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 616
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f2cec1587d8a130800000000000000
+      internalID: 3578346870661721868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 614
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a2a2bdbc4372960800000000000000
+      internalID: 7577082948234127933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 638
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce76bcf0ca6183c0800000000000000
+      internalID: -4359085587211845949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 610
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef58cde06a25e030800000000000000
+      internalID: 3523268879281840108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 628
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10668ee36c62aed70800000000000000
+      internalID: 9073107032192083457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 622
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559d697581407c5d0800000000000000
+      internalID: -3042458520670250667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 616
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0d5ec7b1444c760800000000000000
+      internalID: 7477176166192107695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 590
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca5098c00e770d30800000000000000
+      internalID: 4397622102980582094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 598
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7346d1b6e1f358490800000000000000
+      internalID: -7744714584315042761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 592
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e75dd13862057e10800000000000000
+      internalID: 2194663039949428705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 588
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e71f2d8a7666c00800000000000000
+      internalID: 893515550870830735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 588
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc2cc520f831e630800000000000000
+      internalID: 3954504551885450436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 531
+        width: 66
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1ea0f045fdbc1f0800000000000000
+      internalID: -1023478938174037587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 596
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7d4adc927768780800000000000000
+      internalID: -8681120210282555488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 570
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3b5dba7f7878c10800000000000000
+      internalID: 2055761252727501811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 565
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4506bd9eaf93860800000000000000
+      internalID: 7510309735931860149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 569
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12802216a264a90d0800000000000000
+      internalID: -3415340219574908895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 537
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40d09b64f4d47bc0800000000000000
+      internalID: -3786167240469983154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 571
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308d6c6f594bad470800000000000000
+      internalID: 8420241009505916931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 557
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47888d64994b3a4c0800000000000000
+      internalID: -4277376650660247436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 529
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c4550164890d830800000000000000
+      internalID: 4093939487968939100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 529
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321fb7d7277acabf0800000000000000
+      internalID: -311690164022021853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 491
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b158154707966e9c0800000000000000
+      internalID: -3898312495733832421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 463
+        width: 46
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d34200ecc8f9330800000000000000
+      internalID: 3719846633624845605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 531
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecec86ea5cbaaf40800000000000000
+      internalID: 5740607773638192355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 538
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c7a3155019270e0800000000000000
+      internalID: -2273595409845027754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 515
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc3c6f568bf56d40800000000000000
+      internalID: 5577140268113345783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 517
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6177c3bd920212650800000000000000
+      internalID: 6206277125637175062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 497
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a0b4e8220564ed0800000000000000
+      internalID: -2430166839573411221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 485
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9838baed467255f10800000000000000
+      internalID: 2257754102382166921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 491
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a9087b2201321f0800000000000000
+      internalID: -1070994545090454904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 483
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8071c894793f5c560800000000000000
+      internalID: 7333535399342249736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 487
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86aeefde8670fbab0800000000000000
+      internalID: -4990261714852320664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 491
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37251d00c39ea270800000000000000
+      internalID: 8263704819333932860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_88
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 499
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d885530b67407b2f0800000000000000
+      internalID: -957291487984002931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_89
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 481
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316b2dd380ab651e0800000000000000
+      internalID: -2209374022618925549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_90
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 487
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ceac0cb58f70b60800000000000000
+      internalID: 7712405959855500356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_91
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 469
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf271fb5655a8d60800000000000000
+      internalID: 7893215192406241207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_92
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 471
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902e053083a842a20800000000000000
+      internalID: 3036704021932990985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_93
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 465
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1b913bdeda1d440800000000000000
+      internalID: 4958935901135286693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_94
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 469
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84644e6e9a1846880800000000000000
+      internalID: -8618621220157110712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_95
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 404
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6299200befc4ed10800000000000000
+      internalID: 2154075130016928362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_96
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 464
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332bd71083feeca40800000000000000
+      internalID: 5390508827831284275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_97
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 352
+        width: 56
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0e472815c8b6000800000000000000
+      internalID: 30272104216977620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_98
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 448
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486031cf369d97600800000000000000
+      internalID: 466643059863651972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_99
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 457
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22d9ba675528c130800000000000000
+      internalID: 3587158160583545391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 425
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3ed38e3bb71c980800000000000000
+      internalID: -8520393007382535251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_101
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 434
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d15dbcf51158020800000000000000
+      internalID: 2343298284255518088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_102
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 417
+        width: 43
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec29f53c702b67d0800000000000000
+      internalID: -2924207815193449240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_103
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 418
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30564de0accd01a80800000000000000
+      internalID: -8498049736457820925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_104
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 409
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e351e2056562400800000000000000
+      internalID: 299021327637233299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_105
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 372
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386089304c5e27ee0800000000000000
+      internalID: -1264695915301042557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_106
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 385
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259b1631d5508e3a0800000000000000
+      internalID: -6636048153615156910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_107
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 354
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ccd85d97fa74d10800000000000000
+      internalID: 2109847888255110297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_108
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 370
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8e52cc107d8a760800000000000000
+      internalID: 7469456384713943260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_109
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 370
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b45643a7dcb98080800000000000000
+      internalID: -9184602330702129999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_110
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 368
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261430cc7775b15e0800000000000000
+      internalID: -1937859042617376414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_111
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 376
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9e17448cda9dd00800000000000000
+      internalID: 998019868092656083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_112
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 348
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63547ad87677f80e0800000000000000
+      internalID: -2265460800902183626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_113
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 356
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45497fd6841932aa0800000000000000
+      internalID: -6186941722808314796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_114
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 367
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69f2b191f85ffed0800000000000000
+      internalID: -2378084283673544337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_115
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 356
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60de59e4248f70660800000000000000
+      internalID: 7352117880375602438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_116
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 364
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca558be3114f10080800000000000000
+      internalID: -9222822206974175828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_117
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 334
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60bd3539f41ee540800000000000000
+      internalID: 5038988093646811242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_118
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 354
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554b9ea35f2a05360800000000000000
+      internalID: 7156398982030799957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_119
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 287
+        width: 40
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd1e09a1c1c56ea0800000000000000
+      internalID: -5880080700953190921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_120
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 269
+        width: 57
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bdb502656332ff0800000000000000
+      internalID: -62146226315076774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_121
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 342
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaf7ee156ee45cc0800000000000000
+      internalID: -3723088873850930452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_122
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 342
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5be376426237d90800000000000000
+      internalID: -7101290249640299079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_123
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 333
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca99761f7654320c0800000000000000
+      internalID: -4601758081508468308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_124
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 344
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11e1cda16be3f460800000000000000
+      internalID: 7274416627893002525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_125
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 319
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dafe7b4d16c7f3a0800000000000000
+      internalID: -6631614097156801831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_126
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 338
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c94ffc7b1d17d00800000000000000
+      internalID: 968785982259502173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_127
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 313
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421cd641bbd284b80800000000000000
+      internalID: -8410422022589529820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_128
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 321
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af78c6e459389cc0800000000000000
+      internalID: -3704147656700297311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_129
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 327
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e1a5cbddc68b7a0800000000000000
+      internalID: -6361214774057230698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_130
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 303
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf77a9cb93216540800000000000000
+      internalID: 4999316213368061870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_131
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 305
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15a5baaacf4f01e0800000000000000
+      internalID: -2229475558659087074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_132
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 303
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af510230fc595ab20800000000000000
+      internalID: 3145084631131362810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_133
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 289
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f088454d1f6b65480800000000000000
+      internalID: -8910733662940264433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_134
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 257
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80040622ed776d6e0800000000000000
+      internalID: -1813130004026867704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_135
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 312
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae3234aeca409fb0800000000000000
+      internalID: -4643128964440506707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_136
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 269
+        width: 76
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e25d17ee4cb17cf0800000000000000
+      internalID: -256216656712477983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_137
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 305
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4996e9fed47592330800000000000000
+      internalID: 3686573762223696276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_138
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 287
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d04256b042eeeba0800000000000000
+      internalID: -6057655681202110252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_139
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 272
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da554c0ffc9a516a0800000000000000
+      internalID: -6479085778339867219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_140
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 287
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05bc428eeb7a36c0800000000000000
+      internalID: -4162878641232104178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_141
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 247
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5986d3ec39b7cb0800000000000000
+      internalID: -4865132458440878681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_142
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 246
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b7ef38bfc765c60800000000000000
+      internalID: 7806564423786461993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_143
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 0
+        width: 508
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01388954afa44ac20800000000000000
+      internalID: 3216778472619279120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_144
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 211
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede61c38d05e9d800800000000000000
+      internalID: 637792668457463518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_145
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 254
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e452367af4f423b0800000000000000
+      internalID: -5538032285196856090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_146
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 253
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff239e3206f7ea060800000000000000
+      internalID: 6966645724484809471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_147
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 233
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b909b0165333930800000000000000
+      internalID: 4121696774896261944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_148
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 221
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ce71ebc749ece20800000000000000
+      internalID: 3372796434433174666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_149
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 69
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5732bdedd1e4790800000000000000
+      internalID: -7544059482802522716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_150
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5165be3fbf835330800000000000000
+      internalID: 3698457770554909023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_151
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 45
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e8162650f6fd580800000000000000
+      internalID: -8800193077942579597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_152
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72c26e89d8c2b3a0800000000000000
+      internalID: -6651032862950505860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_153
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 33
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c44484968844290800000000000000
+      internalID: -7907045059990369154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_154
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bd927743cda55d0800000000000000
+      internalID: -3072901677831300290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crow_sniper_sheet_155
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 111
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d5ee8721701e850800000000000000
+      internalID: 6404407921017249086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      crow_sniper_sheet_0: 2545454681393512304
+      crow_sniper_sheet_1: -5379301967676569540
+      crow_sniper_sheet_10: 6699563150195443502
+      crow_sniper_sheet_100: -8520393007382535251
+      crow_sniper_sheet_101: 2343298284255518088
+      crow_sniper_sheet_102: -2924207815193449240
+      crow_sniper_sheet_103: -8498049736457820925
+      crow_sniper_sheet_104: 299021327637233299
+      crow_sniper_sheet_105: -1264695915301042557
+      crow_sniper_sheet_106: -6636048153615156910
+      crow_sniper_sheet_107: 2109847888255110297
+      crow_sniper_sheet_108: 7469456384713943260
+      crow_sniper_sheet_109: -9184602330702129999
+      crow_sniper_sheet_11: 1765273203589975274
+      crow_sniper_sheet_110: -1937859042617376414
+      crow_sniper_sheet_111: 998019868092656083
+      crow_sniper_sheet_112: -2265460800902183626
+      crow_sniper_sheet_113: -6186941722808314796
+      crow_sniper_sheet_114: -2378084283673544337
+      crow_sniper_sheet_115: 7352117880375602438
+      crow_sniper_sheet_116: -9222822206974175828
+      crow_sniper_sheet_117: 5038988093646811242
+      crow_sniper_sheet_118: 7156398982030799957
+      crow_sniper_sheet_119: -5880080700953190921
+      crow_sniper_sheet_12: -6179459521122387720
+      crow_sniper_sheet_120: -62146226315076774
+      crow_sniper_sheet_121: -3723088873850930452
+      crow_sniper_sheet_122: -7101290249640299079
+      crow_sniper_sheet_123: -4601758081508468308
+      crow_sniper_sheet_124: 7274416627893002525
+      crow_sniper_sheet_125: -6631614097156801831
+      crow_sniper_sheet_126: 968785982259502173
+      crow_sniper_sheet_127: -8410422022589529820
+      crow_sniper_sheet_128: -3704147656700297311
+      crow_sniper_sheet_129: -6361214774057230698
+      crow_sniper_sheet_13: -6556697843029003867
+      crow_sniper_sheet_130: 4999316213368061870
+      crow_sniper_sheet_131: -2229475558659087074
+      crow_sniper_sheet_132: 3145084631131362810
+      crow_sniper_sheet_133: -8910733662940264433
+      crow_sniper_sheet_134: -1813130004026867704
+      crow_sniper_sheet_135: -4643128964440506707
+      crow_sniper_sheet_136: -256216656712477983
+      crow_sniper_sheet_137: 3686573762223696276
+      crow_sniper_sheet_138: -6057655681202110252
+      crow_sniper_sheet_139: -6479085778339867219
+      crow_sniper_sheet_14: 5781179732154219202
+      crow_sniper_sheet_140: -4162878641232104178
+      crow_sniper_sheet_141: -4865132458440878681
+      crow_sniper_sheet_142: 7806564423786461993
+      crow_sniper_sheet_143: 3216778472619279120
+      crow_sniper_sheet_144: 637792668457463518
+      crow_sniper_sheet_145: -5538032285196856090
+      crow_sniper_sheet_146: 6966645724484809471
+      crow_sniper_sheet_147: 4121696774896261944
+      crow_sniper_sheet_148: 3372796434433174666
+      crow_sniper_sheet_149: -7544059482802522716
+      crow_sniper_sheet_15: -4932258693371103795
+      crow_sniper_sheet_150: 3698457770554909023
+      crow_sniper_sheet_151: -8800193077942579597
+      crow_sniper_sheet_152: -6651032862950505860
+      crow_sniper_sheet_153: -7907045059990369154
+      crow_sniper_sheet_154: -3072901677831300290
+      crow_sniper_sheet_155: 6404407921017249086
+      crow_sniper_sheet_16: 1367662520777291488
+      crow_sniper_sheet_17: 4566954221090590919
+      crow_sniper_sheet_18: -6766436737971637017
+      crow_sniper_sheet_19: 4060456844000797826
+      crow_sniper_sheet_2: -9161905689618566959
+      crow_sniper_sheet_20: -7056737503053362641
+      crow_sniper_sheet_21: 352201409627840733
+      crow_sniper_sheet_22: -591279096760342446
+      crow_sniper_sheet_23: -4564854928895845649
+      crow_sniper_sheet_24: -6466184922002925034
+      crow_sniper_sheet_25: 5307322887769639413
+      crow_sniper_sheet_26: 6861636660169891959
+      crow_sniper_sheet_27: 5765271075928459222
+      crow_sniper_sheet_28: 511715897840720063
+      crow_sniper_sheet_29: 2605448566870454825
+      crow_sniper_sheet_3: 2461731515027708896
+      crow_sniper_sheet_30: 4454407370080757835
+      crow_sniper_sheet_31: 5852189520381050776
+      crow_sniper_sheet_32: -3936788626998424659
+      crow_sniper_sheet_33: -3688315972730276883
+      crow_sniper_sheet_34: 2338648932087505196
+      crow_sniper_sheet_35: 4969788805584656888
+      crow_sniper_sheet_36: -887314353832106455
+      crow_sniper_sheet_37: -413474038242667600
+      crow_sniper_sheet_38: 8224013243931105647
+      crow_sniper_sheet_39: -5537453429296289652
+      crow_sniper_sheet_4: 6107668869940280699
+      crow_sniper_sheet_40: -5697545467733363300
+      crow_sniper_sheet_41: -1957711770299036904
+      crow_sniper_sheet_42: -3762004440280007008
+      crow_sniper_sheet_43: -4528929213989037065
+      crow_sniper_sheet_44: -6638956662136422156
+      crow_sniper_sheet_45: 4371637355810064784
+      crow_sniper_sheet_46: 7901189961161681216
+      crow_sniper_sheet_47: 5802394442277260741
+      crow_sniper_sheet_48: 5991041490248632777
+      crow_sniper_sheet_49: 3089495219229302022
+      crow_sniper_sheet_5: -5508181694656246168
+      crow_sniper_sheet_50: -8145417294163419093
+      crow_sniper_sheet_51: 5967605680771600140
+      crow_sniper_sheet_52: 8118476220642409131
+      crow_sniper_sheet_53: 3805009124412078502
+      crow_sniper_sheet_54: 3578346870661721868
+      crow_sniper_sheet_55: 7577082948234127933
+      crow_sniper_sheet_56: -4359085587211845949
+      crow_sniper_sheet_57: 3523268879281840108
+      crow_sniper_sheet_58: 9073107032192083457
+      crow_sniper_sheet_59: -3042458520670250667
+      crow_sniper_sheet_6: 2645543801992403501
+      crow_sniper_sheet_60: 7477176166192107695
+      crow_sniper_sheet_61: 4397622102980582094
+      crow_sniper_sheet_62: -7744714584315042761
+      crow_sniper_sheet_63: 2194663039949428705
+      crow_sniper_sheet_64: 893515550870830735
+      crow_sniper_sheet_65: 3954504551885450436
+      crow_sniper_sheet_66: -1023478938174037587
+      crow_sniper_sheet_67: -8681120210282555488
+      crow_sniper_sheet_68: 2055761252727501811
+      crow_sniper_sheet_69: 7510309735931860149
+      crow_sniper_sheet_7: 2048143999716510789
+      crow_sniper_sheet_70: -3415340219574908895
+      crow_sniper_sheet_71: -3786167240469983154
+      crow_sniper_sheet_72: 8420241009505916931
+      crow_sniper_sheet_73: -4277376650660247436
+      crow_sniper_sheet_74: 4093939487968939100
+      crow_sniper_sheet_75: -311690164022021853
+      crow_sniper_sheet_76: -3898312495733832421
+      crow_sniper_sheet_77: 3719846633624845605
+      crow_sniper_sheet_78: 5740607773638192355
+      crow_sniper_sheet_79: -2273595409845027754
+      crow_sniper_sheet_8: 3938692347712373099
+      crow_sniper_sheet_80: 5577140268113345783
+      crow_sniper_sheet_81: 6206277125637175062
+      crow_sniper_sheet_82: -2430166839573411221
+      crow_sniper_sheet_83: 2257754102382166921
+      crow_sniper_sheet_84: -1070994545090454904
+      crow_sniper_sheet_85: 7333535399342249736
+      crow_sniper_sheet_86: -4990261714852320664
+      crow_sniper_sheet_87: 8263704819333932860
+      crow_sniper_sheet_88: -957291487984002931
+      crow_sniper_sheet_89: -2209374022618925549
+      crow_sniper_sheet_9: -8304754164260869540
+      crow_sniper_sheet_90: 7712405959855500356
+      crow_sniper_sheet_91: 7893215192406241207
+      crow_sniper_sheet_92: 3036704021932990985
+      crow_sniper_sheet_93: 4958935901135286693
+      crow_sniper_sheet_94: -8618621220157110712
+      crow_sniper_sheet_95: 2154075130016928362
+      crow_sniper_sheet_96: 5390508827831284275
+      crow_sniper_sheet_97: 30272104216977620
+      crow_sniper_sheet_98: 466643059863651972
+      crow_sniper_sheet_99: 3587158160583545391
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
