@@ -9,9 +9,9 @@ public static class LastRailCampaign
     public const string MenuScene = "MenuPrincipal";
     public const string TrainScene = "TrenFenix";
 #if UNITY_EDITOR
-    private static readonly string SaveKey = Application.isBatchMode && Array.IndexOf(Environment.GetCommandLineArgs(),"-lr34QA")>=0 ? "LAST_RAIL_V34_QA" : "LAST_RAIL_V2_CAMPAIGN_1";
+    private static readonly string SaveKey = Application.isBatchMode && Array.IndexOf(Environment.GetCommandLineArgs(),"-lr34QA")>=0 ? "LAST_RAIL_V34_QA" : "LAST_RAIL_REMASTERED_CAMPAIGN_1";
 #else
-    private const string SaveKey = "LAST_RAIL_V2_CAMPAIGN_1";
+    private const string SaveKey = "LAST_RAIL_REMASTERED_CAMPAIGN_1";
 #endif
     public static readonly string[] Scenes = { "EstacionDelMercado", "CamposDeTrigo", "BarrioDeHardware", "EstacionCentral", "EstacionGenesis" };
     public static readonly string[] Titles = { "Estación del Mercado", "Campos de Trigo", "Barrio de Hardware", "Estación Central", "Estación Génesis" };
@@ -31,6 +31,8 @@ public static class LastRailCampaign
         public int passengers = 1;
         public int allegiance;
         public int ending;
+        public V65ArsenalSnapshot arsenal;
+        public string[] rewards;
     }
 
     private static Checkpoint data;
@@ -49,6 +51,18 @@ public static class LastRailCampaign
     public static int Allegiance => Data.allegiance;
     public static int Ending => Data.ending;
     public static bool HasSave => PlayerPrefs.HasKey(SaveKey);
+    public static V65ArsenalSnapshot Arsenal => Data.arsenal;
+    public static bool IsExpeditionScene(string s) => Array.IndexOf(Scenes,s)>=0;
+    public static bool HasReward(string id) => !string.IsNullOrWhiteSpace(id) && Data.rewards!=null && Array.IndexOf(Data.rewards,id)>=0;
+    public static bool ClaimReward(string id)
+    {
+        if(string.IsNullOrWhiteSpace(id)||HasReward(id))return false;
+        var old=Data.rewards ?? Array.Empty<string>();
+        Data.rewards=new string[old.Length+1];Array.Copy(old,Data.rewards,old.Length);Data.rewards[old.Length]=id;
+        // Only the id is made durable now; health/ammo checkpoint and retry semantics remain separate.
+        if(HasSave) Save();
+        return true;
+    }
 
     public static void EnsureStation(int station)
     {
@@ -97,13 +111,25 @@ public static class LastRailCampaign
     public static void Depart(int next, float health, float fuel, int parts, int provisions, int medical, int reputation, int allegiance = 0)
     {
         if (next < 2 || next > 5 || Data.aboard) return;
+        var weapon=LastRailScene.Find<LastRailV6.Combat.ExpeditionRangedAttack>(SceneManager.GetActiveScene());
+        if(weapon)
+        {
+            var snapshot=weapon.Capture();var stock=new LastRailV6.Combat.ExpeditionInventoryState(60);
+            if(stock.TryRestore(snapshot.items))
+            {
+                stock.TryAdd("ammo",8);
+                if(next>=3)stock.TryAdd("shell",4);
+                snapshot.items=stock.Capture();
+            }
+            Data.arsenal=snapshot;
+        }
         Data.station = next;
         Data.aboard = true;
         Data.health = Mathf.Clamp(health, 1f, 100f);
         Data.fuel = Mathf.Clamp(fuel, 0f, 100f);
         Data.parts = Mathf.Max(0, parts);
-        Data.provisions += provisions;
-        Data.medical += medical;
+        Data.provisions = Mathf.Max(0, Data.provisions + provisions);
+        Data.medical = Mathf.Max(0, Data.medical + medical);
         Data.reputation += reputation;
         if (next == 4) Data.passengers++;
         if (allegiance != 0) Data.allegiance = allegiance;

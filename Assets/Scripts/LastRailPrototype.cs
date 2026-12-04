@@ -6,6 +6,7 @@ using UnityEngine.Tilemaps;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
+[DefaultExecutionOrder(-100)]
 public class LastRailPrototype : MonoBehaviour
 {
     private const float StreetY = -4.35f;
@@ -32,15 +33,18 @@ public class LastRailPrototype : MonoBehaviour
     private float health = 100f;
     private float fuel = 68f;
     private float dialogueTimer;
+    [SerializeField] private bool presentationV7;
     private float attackCooldown;
     private EnemyController[] sceneEnemies;
     private MarketInteractive[] sceneInteractives;
+    private V3Mechanism[] mechanisms;
     private int lastHudHealth = -1, lastHudFuel = -1, lastHudSupplies = -1, lastHudParts = -1, lastHudStage = -1;
     private bool lastHudDefeated;
     private float lastPlayerX;
     private bool leaving;
     public bool IsDefeated => health <= 0f;
     private const float TrainX = -10.4f;
+    [SerializeField] private Transform trainExit;
 
     private static Sprite whiteSprite;
     private static Dictionary<Color, Sprite> coloredSprites = new();
@@ -48,12 +52,15 @@ public class LastRailPrototype : MonoBehaviour
     private void Start()
     {
         ResolveSceneReferences();
+        if(npc)Actor703.Attach(npc,npc.GetComponentInChildren<SpriteRenderer>(),"elena",null,player?player.transform:null);
+        if(presentationV7 && healthText && healthText.canvas)healthText.canvas.enabled=false;
         LastRailCampaign.EnsureStation(1);
         health = LastRailCampaign.Health;
         fuel = LastRailCampaign.Fuel;
         MechanicalParts = LastRailCampaign.Parts;
         sceneEnemies = LastRailScene.All<EnemyController>(gameObject.scene);
         sceneInteractives = LastRailScene.All<MarketInteractive>(gameObject.scene);
+        mechanisms = LastRailScene.All<V3Mechanism>(gameObject.scene);
         if (player != null) lastPlayerX = player.transform.position.x;
         if (player == null || npc == null || promptText == null || dialogueText == null || objectiveText == null)
             Debug.LogError("LAST RAIL: faltan referencias esenciales del Mercado.", this);
@@ -243,24 +250,32 @@ public class LastRailPrototype : MonoBehaviour
         bool pressedAttack = Keyboard.current != null && Keyboard.current.fKey.wasPressedThisFrame;
         float npcDistance = Vector2.Distance(player.transform.position, npc.position);
         SupplyPickup nearbySupply = FindNearbySupply();
+        bool hasEnemyTarget = false;
+        if (sceneEnemies != null)
+            foreach (var enemy in sceneEnemies)
+                if (enemy != null && !enemy.IsDefeated && Vector2.Distance(player.transform.position, enemy.transform.position) < 1.45f)
+                { hasEnemyTarget = true; break; }
 
         attackCooldown = Mathf.Max(0f, attackCooldown - Time.deltaTime);
-        if (pressedAttack && attackCooldown <= 0f)
+            if (pressedAttack && hasEnemyTarget && attackCooldown <= 0f && MarketInteractionInput.TryConsume(true))
         {
             attackCooldown = 0.35f;
+            player.BeginStrike(.20f,()=>{
             foreach (var enemy in sceneEnemies)
             {
                 if (enemy == null || enemy.IsDefeated || Vector2.Distance(player.transform.position, enemy.transform.position) >= 1.45f) continue;
                 enemy.ReceiveDamage(25f);
                 SetDialogue(enemy.IsDefeated ? "INFECTADO DERROTADO" : "Golpe certero.", 1.4f);
             }
+            });
         }
 
-        if (missionStage == 3 && Mathf.Abs(player.transform.position.x - TrainX) < 1.35f)
+        if (missionStage == 3 && (trainExit ? Vector2.Distance(player.transform.position,trainExit.position) < 1.5f : Mathf.Abs(player.transform.position.x - TrainX) < 1.35f))
         {
             promptText.text = "E  Subir al Tren Fénix";
-            if (pressedInteract)
+            if (pressedInteract && MarketInteractionInput.TryConsume(false))
             {
+                player.GetComponent<V7ActorArt>()?.Pose("interact",.35f);
                 leaving = true;
                 LastRailCampaign.Depart(2, health, fuel, MechanicalParts, 1, 1, 1);
                 return;
@@ -269,10 +284,13 @@ public class LastRailPrototype : MonoBehaviour
         else if (nearbySupply != null && missionStage >= 1)
         {
             promptText.text = "E  Recoger " + nearbySupply.name.ToLowerInvariant();
-            if (pressedInteract)
+            if (pressedInteract && MarketInteractionInput.TryConsume(false))
+            {
+                player.GetComponent<V7ActorArt>()?.Pose("interact",.3f);
                 Collect(nearbySupply);
+            }
         }
-        else if (npcDistance < 1.8f)
+        else if (npcDistance < 1.8f && (missionStage == 0 || missionStage == 2))
         {
             promptText.text = missionStage switch
             {
@@ -282,18 +300,29 @@ public class LastRailPrototype : MonoBehaviour
                 _ => "Elena: El Tren Fénix puede partir"
             };
 
-            if (pressedInteract)
+            if (pressedInteract && MarketInteractionInput.TryConsume(false))
+            {
+                if(missionStage==2)player.GetComponent<V7ActorArt>()?.Pose("interact",.35f);
                 TalkToNpc();
-        }
-        else if (MarketInteractive.FindNearby(player.transform.position, sceneInteractives) is MarketInteractive interactive)
-        {
-            promptText.text = "E  " + interactive.Label;
-            if (pressedInteract)
-                SetDialogue(interactive.Interact(this), 4f);
+            }
         }
         else
         {
-            promptText.text = string.Empty;
+            var interactive = MarketInteractive.FindNearby(player.transform.position, sceneInteractives);
+            float distance = interactive != null ? Vector2.Distance(player.transform.position, interactive.transform.position) : float.PositiveInfinity;
+            var mechanism = V3Mechanism.NearestUse(mechanisms, player.transform.position, ref distance);
+            promptText.text = mechanism != null ? mechanism.Prompt : interactive != null ? "E  " + interactive.Label : string.Empty;
+            if (pressedInteract && mechanism != null)
+            {
+                player.GetComponent<V7ActorArt>()?.Pose("interact",.3f);
+                var message = mechanism.Use();
+                if (message != null) SetDialogue(message, 6f);
+            }
+            else if (pressedInteract && interactive != null && MarketInteractionInput.TryConsume(false))
+            {
+                player.GetComponent<V7ActorArt>()?.Pose("interact",.3f);
+                SetDialogue(interactive.Interact(this), 4f);
+            }
         }
 
         bool showPrompt = !string.IsNullOrEmpty(promptText.text);
@@ -323,6 +352,7 @@ public class LastRailPrototype : MonoBehaviour
 
     private void TalkToNpc()
     {
+        Actor703.Talk(npc);
         if (missionStage == 0)
         {
             missionStage = 1;
@@ -771,6 +801,13 @@ public class LastRailPrototype : MonoBehaviour
     }
 
     public int MechanicalParts { get; private set; }
+    public bool AwardPart()
+    {
+        if (IsDefeated || leaving) return false;
+        MechanicalParts++;
+        RefreshHud();
+        return true;
+    }
     public bool SpendPart()
     {
         if (IsDefeated || MechanicalParts <= 0) return false;
@@ -785,9 +822,11 @@ public class LastRailPrototype : MonoBehaviour
     {
         if (IsDefeated || leaving || amount <= 0f) return;
         health = Mathf.Max(0f, health - amount);
+        if(player)player.GetComponent<V7ActorArt>()?.Pose("hurt",.28f);
         if (IsDefeated)
         {
             player?.SetControlEnabled(false);
+            player?.GetComponent<V7ActorArt>()?.Pose("down",999f);
             if (promptText != null) promptText.gameObject.SetActive(false);
             if (actionPanel != null) actionPanel.gameObject.SetActive(false);
             SetDialogue("Marco ha caído. Pulsa R para reintentar.", 0f);
@@ -798,7 +837,11 @@ public class LastRailPrototype : MonoBehaviour
 
     private void OnGUI()
     {
-        if (IsDefeated) LastRailUI.Defeat(() => SceneManager.LoadScene(gameObject.scene.name));
+        if (IsDefeated){LastRailUI.Defeat(() => SceneManager.LoadScene(gameObject.scene.name));return;}
+        if(!presentationV7)return;
+        var old=LastRailUI.Begin();
+        LastRailUI.Expedition("Estación del Mercado",health,fuel,collectedSupplies,3,objectiveText?objectiveText.text:"",promptText?promptText.text:"",dialogueTimer>0&&dialogueText?dialogueText.text:"");
+        LastRailUI.End(old);
     }
 
     private void SetDialogue(string message, float duration)

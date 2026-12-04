@@ -9,6 +9,8 @@ public sealed class CameraFollow : MonoBehaviour
     public float LevelLeft = -13f;
     public float LevelRight = 13f;
     public SpriteRenderer FarBackground;
+    public bool trackElevation;
+    public float lookAhead;
     private Camera view;
     private float designSize;
     private float initialTargetY;
@@ -30,10 +32,12 @@ public sealed class CameraFollow : MonoBehaviour
         float right = Mathf.Min(MaxX, LevelRight - halfWidth);
         if (left > right) left = right = (LevelLeft + LevelRight) * 0.5f;
         float smoothing = 1f - Mathf.Exp(-Time.deltaTime * 5f);
-        position.x = Mathf.Clamp(Mathf.Lerp(position.x, Mathf.Clamp(Target.position.x, left, right), smoothing), left, right);
+        float desiredX=Target.position.x;
+        if(lookAhead>0 && Target.TryGetComponent<PlayerController>(out var actor) && actor.IsMoving)desiredX+=actor.FacingDirection.x*lookAhead;
+        position.x = Mathf.Clamp(Mathf.Lerp(position.x, Mathf.Clamp(desiredX, left, right), smoothing), left, right);
         // Preserve authored framing on flat ground; gently follow sustained elevation changes.
         float deltaY = Target.position.y - initialTargetY;
-        float desiredY = CenterY + Mathf.Clamp(Mathf.Sign(deltaY) * Mathf.Max(0f, Mathf.Abs(deltaY) - .65f), -1.25f, 2.25f);
+        float desiredY = CenterY + Mathf.Clamp(Mathf.Sign(deltaY) * Mathf.Max(0f, Mathf.Abs(deltaY) - .65f), trackElevation?-5f:-1.25f,trackElevation?5f:2.25f);
         position.y = Mathf.Lerp(position.y, desiredY, 1f - Mathf.Exp(-Time.deltaTime * 2.6f));
         position.z = -10f;
         transform.position = position;

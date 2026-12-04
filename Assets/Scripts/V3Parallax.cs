@@ -63,7 +63,8 @@ public sealed class V3Parallax : MonoBehaviour
             // A sky is a single image, not a repeating strip of suns or moons.
             float margin = Mathf.Max(0f,(width-viewportWidth)*.5f-.02f);
             float drift = Mathf.Clamp(origin-cameraOrigin-(cameraX-cameraOrigin)*factor,-margin,margin);
-            transform.position = new Vector3(cameraX+drift,view.transform.position.y,transform.position.z);
+            var pivotOffset = transform.TransformVector(layerRenderer.sprite.bounds.center);
+            transform.position = new Vector3(cameraX+drift-pivotOffset.x,view.transform.position.y-pivotOffset.y,transform.position.z);
             return;
         }
         float nominal = origin + (cameraX - cameraOrigin) * (1f-factor);

@@ -2,9 +2,10 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 // Standalone mechanisms that do not replace or consume campaign mission pickups.
+[DefaultExecutionOrder(100)]
 public sealed class V3Mechanism : MonoBehaviour
 {
-    public enum MechanismKind { Switch, Gate, SupplyCrate, Destructible, Lift, Spores, Beacon, Rotor }
+    public enum MechanismKind { Switch, Gate, SupplyCrate, Destructible, Lift, Spores, Beacon, Rotor, Door, Generator, Document, Passage }
     [SerializeField] private MechanismKind kind;
     [SerializeField] private SpriteRenderer visual;
     [SerializeField] private Collider2D solid;
@@ -14,6 +15,7 @@ public sealed class V3Mechanism : MonoBehaviour
     [SerializeField] private float range = 1.5f;
     [SerializeField] private float travel = 1.15f;
     [SerializeField] private float period = 4f;
+    [SerializeField, TextArea(2, 5)] private string interactionText;
     private PlayerController player;
     private LastRailPrototype market;
     private CampaignStation station;
@@ -26,32 +28,75 @@ public sealed class V3Mechanism : MonoBehaviour
     private bool hazardActive;
     private Sprite initialSprite;
     private float transitionRemaining;
+    private Bounds doorBounds;
+    [SerializeField] private V3Mechanism powerSource;
+    [SerializeField] private string contextualLabel;
     private V3Mechanism[] peers;
-    private static int lastInteractFrame = -1, lastBreakFrame = -1;
-    private static int lastInteractPlayer, lastBreakPlayer;
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    private static void ResetInputFrames() { lastInteractFrame = lastBreakFrame = -1; }
     private bool ConsumePress(bool attack)
     {
-        int id = player.GetInstanceID();
-        if (attack)
-        {
-            if (lastBreakFrame == Time.frameCount && lastBreakPlayer == id) return false;
-            lastBreakFrame = Time.frameCount; lastBreakPlayer = id;
-        }
-        else
-        {
-            if (lastInteractFrame == Time.frameCount && lastInteractPlayer == id) return false;
-            lastInteractFrame = Time.frameCount; lastInteractPlayer = id;
-        }
-        return true;
+        return MarketInteractionInput.TryConsume(attack);
     }
-    private bool Actionable => !activated && ((kind == MechanismKind.Switch && linked != null) || kind == MechanismKind.SupplyCrate || kind == MechanismKind.Destructible);
+    private bool Actionable => kind == MechanismKind.Door || kind == MechanismKind.Document || kind == MechanismKind.Passage || (!activated && ((kind == MechanismKind.Switch && linked != null) || kind == MechanismKind.Generator || kind == MechanismKind.SupplyCrate || kind == MechanismKind.Destructible));
+    public bool CanUse => isActiveAndEnabled && Actionable && kind != MechanismKind.Destructible && Near;
+    public string Prompt => !string.IsNullOrEmpty(contextualLabel) ? "E · " + contextualLabel : kind switch
+    {
+        MechanismKind.Door => activated ? "E · Cerrar puerta" : "E · Abrir puerta",
+        MechanismKind.Document => "E · Leer documento",
+        MechanismKind.Generator => "E · Activar generador",
+        MechanismKind.SupplyCrate => "E · Recoger auxilio (+10 salud)",
+        _ => "E · Activar mecanismo"
+    };
+
+    public static V3Mechanism NearestUse(V3Mechanism[] items, Vector3 position, ref float distance)
+    {
+        V3Mechanism nearest = null;
+        foreach (var item in items)
+        {
+            if (item == null || !item.CanUse) continue;
+            float next = Vector2.Distance(position, item.transform.position);
+            if (next >= distance) continue;
+            nearest = item; distance = next;
+        }
+        return nearest;
+    }
+
+    public string Use()
+    {
+        if (!CanUse || !ConsumePress(false)) return null;
+        switch (kind)
+        {
+            case MechanismKind.Passage:
+                return TryGetComponent<V6InteriorDoorway>(out var doorway) ? doorway.Traverse(player) : "Acceso fuera de servicio.";
+            case MechanismKind.Door:
+                if (!activated && powerSource != null && !powerSource.activated) return "Sin corriente. Busca el panel de alimentación.";
+                if (activated && solid != null && player.TryGetComponent<Collider2D>(out var actor) && doorBounds.Intersects(actor.bounds))
+                    return "Apártate del umbral para cerrar la puerta.";
+                activated = !activated;
+                if (solid != null) solid.enabled = !activated;
+                SetState();
+                return activated ? "Puerta abierta." : "Puerta cerrada.";
+            case MechanismKind.Document:
+                return string.IsNullOrWhiteSpace(interactionText) ? "La nota es ilegible." : interactionText;
+            case MechanismKind.SupplyCrate:
+                activated = true;
+                if (market != null) market.V3Recover(10f); else if (station != null) station.V3Recover(10f);
+                SetState();
+                return "Alijo registrado · hasta 10 de salud recuperada.";
+            case MechanismKind.Switch:
+            case MechanismKind.Generator:
+                activated = true;
+                if (linked != null) linked.OpenGate();
+                SetState();
+                return string.IsNullOrWhiteSpace(interactionText) ? "Mecanismo activado." : interactionText;
+            default: return null;
+        }
+    }
     private void Awake()
     {
         origin = transform.position;
         if (visual == null) visual = GetComponent<SpriteRenderer>();
         if (solid == null) solid = GetComponent<Collider2D>();
+        if (kind == MechanismKind.Door && solid != null) doorBounds = solid.bounds;
         initialColor = visual != null ? visual.color : Color.white;
         initialSprite = visual != null ? visual.sprite : null;
         if (kind == MechanismKind.Lift)
@@ -102,20 +147,8 @@ public sealed class V3Mechanism : MonoBehaviour
                 c.a *= phase < .38f ? .82f : 1f; visual.color = c;
             }
         }
-        if (activated || !Near || Keyboard.current == null || !IsNearestAction()) return;
-        if (kind == MechanismKind.Switch && Keyboard.current.eKey.wasPressedThisFrame)
-        {
-            if (linked != null && ConsumePress(false)) { linked.OpenGate(); activated = true; SetState(); }
-        }
-        else if (kind == MechanismKind.SupplyCrate && Keyboard.current.eKey.wasPressedThisFrame)
-        {
-            if (!ConsumePress(false)) return;
-            activated = true;
-            if (market != null) market.V3Recover(10f);
-            if (station != null) station.V3Recover(10f);
-            SetState();
-        }
-        else if (kind == MechanismKind.Destructible && Keyboard.current.fKey.wasPressedThisFrame && Time.time-lastAttack >= .3f)
+        if (kind == MechanismKind.Destructible && !activated && Near && IsNearestAction() &&
+            Keyboard.current != null && Keyboard.current.fKey.wasPressedThisFrame && Time.time-lastAttack >= .3f)
         {
             if (!ConsumePress(true)) return;
             lastAttack = Time.time; hits++;
@@ -139,18 +172,26 @@ public sealed class V3Mechanism : MonoBehaviour
     }
     private void OpenGate()
     {
-        if (kind != MechanismKind.Gate || activated) return;
+        if ((kind != MechanismKind.Gate && kind != MechanismKind.Door) || activated) return;
         activated = true; if (solid != null) solid.enabled = false; SetState();
     }
     private void SetState()
     {
         if (visual == null) return;
+        if (kind == MechanismKind.Door && !activated)
+        {
+            transitionRemaining = 0f;
+            visual.sprite = initialSprite;
+            visual.color = initialColor;
+            return;
+        }
         if (alternate != null)
         {
             visual.color = Color.white;
             if (transition != null && kind != MechanismKind.Destructible) { visual.sprite = transition; transitionRemaining = .25f; }
             else visual.sprite = alternate;
         }
+        else if (kind == MechanismKind.Door) visual.color = activated ? new Color(1,1,1,.25f) : initialColor;
         else if (kind == MechanismKind.Gate) visual.color = new Color(1,1,1,.2f);
         else visual.color = new Color(.63f,.79f,.68f,.65f);
     }
@@ -171,12 +212,15 @@ public sealed class V3Mechanism : MonoBehaviour
     }
     private void OnGUI()
     {
+        if (kind != MechanismKind.Destructible && kind != MechanismKind.Spores) return;
         if (!Near || activated || !IsNearestAction()) return;
-        string label = kind == MechanismKind.Switch ? (linked == null ? "Interruptor sin enlace" : "E · Activar mecanismo") : kind == MechanismKind.SupplyCrate ? "E · Recoger auxilio (+10 salud)" : kind == MechanismKind.Destructible ? "F · Romper barricada ("+hits+"/2)" : kind == MechanismKind.Gate ? "Busca el interruptor cercano" : kind == MechanismKind.Spores ? (hazardActive ? "¡Peligro activo!" : "Peligro en pausa") : "";
-        if (label.Length == 0) return;
         var old = LastRailUI.Begin();
-        LastRailUI.Panel(new Rect(460,605,360,37));
-        LastRailUI.Text(new Rect(472,610,336,27),label,true);
+        string label = kind == MechanismKind.Destructible ? "F · Romper barricada ("+hits+"/2)" : hazardActive ? "¡Peligro activo!" : "Peligro en pausa";
+        if (label.Length > 0)
+        {
+            LastRailUI.Panel(new Rect(460,605,360,37));
+            LastRailUI.Text(new Rect(472,610,336,27),label,true);
+        }
         LastRailUI.End(old);
     }
 }

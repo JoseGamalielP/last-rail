@@ -30,6 +30,6 @@ public static class LastRailV3Audit
                 if(maps<6 || collision<1 || mechanisms<1 || layers!=5 || missing>0) Debug.LogError(result); else Debug.Log(result);
                 if(opened) EditorSceneManager.CloseScene(sc,true);
             }
-        } finally { EditorSceneManager.RestoreSceneManagerSetup(setup); }
+        } finally { if (setup != null && setup.Length > 0) EditorSceneManager.RestoreSceneManagerSetup(setup); }
     }
 }

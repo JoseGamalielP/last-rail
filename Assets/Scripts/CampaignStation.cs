@@ -19,21 +19,26 @@ public sealed class CampaignStation : MonoBehaviour
     private EnemyController[] enemies;
     private Camera stationCamera;
     private SupplyPickup[] pickups;
+    private V3Mechanism[] mechanisms;
     private float health, fuel, cooldown, lastX;
     private int parts, collected, provisions, medical, stage, reputation, allegiance, ending;
     private bool departing;
     private string dialogue, prompt;
+    private string shownDialogue;
+    private float shownUntil;
     private bool IsDefeated => health <= 0f;
     private string StationName => LastRailCampaign.Titles[Mathf.Clamp(station - 1,0,4)];
 
     private void Start()
     {
+        if(contact)Actor703.Attach(contact,contact.GetComponentInChildren<SpriteRenderer>(),station==2?"farmer":station==5?"technologist":"rodrigo",null,player?player.transform:null);
         LastRailCampaign.EnsureStation(station);
         health = LastRailCampaign.Health; fuel = LastRailCampaign.Fuel; parts = LastRailCampaign.Parts;
         allegiance = LastRailCampaign.Allegiance;
         player ??= LastRailScene.Find<PlayerController>(gameObject.scene);
         stationCamera = LastRailScene.Find<Camera>(gameObject.scene);
         pickups = LastRailScene.All<SupplyPickup>(gameObject.scene);
+        mechanisms = LastRailScene.All<V3Mechanism>(gameObject.scene);
         enemies = LastRailScene.All<EnemyController>(gameObject.scene);
         if (player == null || contact == null || exit == null || pickups.Length < required)
         {
@@ -65,7 +70,10 @@ public sealed class CampaignStation : MonoBehaviour
                 float distance = Vector2.Distance(player.transform.position, enemy.transform.position);
                 if (distance < range) { range = distance; nearest = enemy; }
             }
-            if (nearest != null) { nearest.ReceiveDamage(25f); dialogue = nearest.IsDefeated ? "Enemigo derrotado." : "Golpe certero."; }
+            if (nearest != null && MarketInteractionInput.TryConsume(true)) player.BeginStrike(.23f,()=>{
+                if(!nearest || nearest.IsDefeated || Vector2.Distance(player.transform.position,nearest.transform.position)>=1.65f)return;
+                nearest.ReceiveDamage(25f); dialogue = nearest.IsDefeated ? "Enemigo derrotado." : "Golpe certero.";
+            });
         }
         bool interact = LastRailUI.Pressed(Key.E);
         bool nearContact = Vector2.Distance(player.transform.position, contact.position) < 1.9f;
@@ -89,7 +97,7 @@ public sealed class CampaignStation : MonoBehaviour
         if (stage == 3 && nearExit)
         {
             prompt = "E  Subir al Tren Fénix";
-            if (interact) { departing = true; LastRailCampaign.Depart(station + 1, health, fuel, parts, provisions, medical, reputation, allegiance); }
+            if (interact) { player.GetComponent<V7ActorArt>()?.Pose("interact",.35f); departing = true; LastRailCampaign.Depart(station + 1, health, fuel, parts, provisions, medical, reputation, allegiance); }
             return;
         }
         SupplyPickup nearestSupply = null; float pickupRange = 1.45f;
@@ -103,16 +111,21 @@ public sealed class CampaignStation : MonoBehaviour
         if (nearestSupply != null)
         {
             prompt = "E  Recuperar " + nearestSupply.name;
-            if (interact) Collect(nearestSupply);
+            if (interact) { player.GetComponent<V7ActorArt>()?.Pose("interact",.3f); Collect(nearestSupply); }
         }
-        else if (nearContact)
+        else if (nearContact && (stage == 0 || stage == 2))
         {
             prompt = stage == 0 ? "E  Hablar con " + contactName : stage == 2 ? "E  Entregar " + resourceName : stage == 1 ? "Recupera los recursos y vuelve" : "Dirígete a la salida (derecha)";
-            if (interact && stage == 0) { stage = 1; dialogue = request; }
-            else if (interact && stage == 2 && station != 4) CompleteMission();
+            if (interact && stage == 0) { Actor703.Talk(contact);stage = 1; dialogue = request; }
+            else if (interact && stage == 2 && station != 4) { player.GetComponent<V7ActorArt>()?.Pose("interact",.35f); CompleteMission(); }
         }
-        else if (nearExit && stage < 3) prompt = "Completa primero la misión de esta estación.";
-        else prompt = "";
+        else
+        {
+            float distance = float.PositiveInfinity;
+            var mechanism = V3Mechanism.NearestUse(mechanisms, player.transform.position, ref distance);
+            prompt = mechanism != null ? mechanism.Prompt : nearExit && stage < 3 ? "Completa primero la misión de esta estación." : "";
+            if (interact && mechanism != null) { player.GetComponent<V7ActorArt>()?.Pose("interact",.3f); dialogue = mechanism.Use() ?? dialogue; }
+        }
     }
     private void Collect(SupplyPickup supply)
     {
@@ -130,6 +143,7 @@ public sealed class CampaignStation : MonoBehaviour
     }
     private void CompleteMission()
     {
+        Actor703.Talk(contact);
         if (stage != 2) return;
         stage = 3; fuel = Mathf.Min(100,fuel+20); reputation++; dialogue = completed;
     }
@@ -152,8 +166,9 @@ public sealed class CampaignStation : MonoBehaviour
     {
         if (IsDefeated || departing || ending != 0 || amount <= 0f) return;
         health = Mathf.Max(0,health-amount);
+        if(player)player.GetComponent<V7ActorArt>()?.Pose("hurt",.28f);
         dialogue = IsDefeated ? "Marco ha caído." : "Marco recibió daño.";
-        if (IsDefeated) player?.SetControlEnabled(false);
+        if (IsDefeated) { player?.SetControlEnabled(false); player?.GetComponent<V7ActorArt>()?.Pose("down",999f); }
     }
     private void Retry() => SceneManager.LoadScene(gameObject.scene.name);
     private void OnGUI()
@@ -168,17 +183,8 @@ public sealed class CampaignStation : MonoBehaviour
             if (LastRailUI.Button(new Rect(250,440,780,50), "Menú principal")) LastRailCampaign.ToMenu();
             LastRailUI.End(old); return;
         }
-        LastRailUI.Panel(new Rect(20,16,410,135));
-        LastRailUI.Title(new Rect(34,25,385,38), StationName);
-        LastRailUI.Text(new Rect(34,65,380,23), $"SALUD  {health:0}     COMBUSTIBLE  {fuel:0}", true);
-        LastRailUI.Bar(new Rect(34,91,170,8), health/100,new Color(.37f,.86f,.58f));
-        LastRailUI.Bar(new Rect(220,91,170,8), fuel/100,new Color(.92f,.67f,.28f));
-        LastRailUI.Text(new Rect(34,107,380,35), $"Recursos {collected}/{required}  ·  Piezas {parts}  ·  Reputación {LastRailCampaign.Reputation+reputation}", true);
-        LastRailUI.Panel(new Rect(780,16,480,110));
-        LastRailUI.Text(new Rect(800,28,440,86), "OBJETIVO\n" + (stage == 0 ? "Habla con " + contactName : stage == 1 ? "Recupera " + resourceName + " (" + collected + "/" + required + ")" : stage == 2 ? "Regresa con " + contactName : station == 5 ? "Activa el núcleo de Génesis" : "Sube al Tren Fénix, extremo derecho"));
-        LastRailUI.Panel(new Rect(180,156,920,74));
-        LastRailUI.Text(new Rect(196,162,888,34), dialogue ?? "", true);
-        LastRailUI.Text(new Rect(196,195,888,30), string.IsNullOrEmpty(prompt) ? "A/D: mover  ·  Espacio: salto  ·  E: interactuar  ·  F: ataque  ·  Esc: menú" : prompt, true);
+        if(shownDialogue!=dialogue){shownDialogue=dialogue;shownUntil=Time.time+6f;}
+        LastRailUI.Expedition(StationName,health,fuel,collected,required,stage == 0 ? "Habla con " + contactName : stage == 1 ? "Recupera " + resourceName : stage == 2 ? "Regresa con " + contactName : station == 5 ? "Activa el núcleo de Génesis" : "Sube al Tren Fénix, extremo derecho",prompt,Time.time<shownUntil?dialogue:"");
         if (stage < 3) DrawTag(contact, contactName, 1.6f);
         if (stage == 3) DrawTag(exit, station == 5 ? "CONSOLA GÉNESIS" : "EMBARQUE FÉNIX", 1.45f);
         if (stage == 1 && pickups != null)
