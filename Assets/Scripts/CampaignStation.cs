@@ -160,6 +160,7 @@ public sealed class CampaignStation : MonoBehaviour
         if (stage != 3 || ending != 0) return;
         ending = LastRailCampaign.Finish(choice,reputation);
         player.SetControlEnabled(false);
+        SceneManager.LoadScene("IntroduccionCinematica");
     }
     public void V3Recover(float amount) { if (!IsDefeated && !departing && ending == 0) health = Mathf.Min(100f, health + Mathf.Max(0f, amount)); }
     public void TakeDamage(float amount)
@@ -175,14 +176,6 @@ public sealed class CampaignStation : MonoBehaviour
     {
         if (IsDefeated) { LastRailUI.Defeat(Retry); return; }
         var old = LastRailUI.Begin();
-        if (ending != 0)
-        {
-            LastRailUI.Panel(new Rect(220,190,840,340));
-            LastRailUI.Title(new Rect(250,220,780,68), ending == 1 ? "HÉROE" : ending == 2 ? "SOLITARIO" : "TRAIDOR");
-            LastRailUI.Text(new Rect(250,300,780,105), ending == 1 ? "La planta de Génesis devuelve la energía. Las colonias se reconectan gracias al Tren Fénix." : ending == 2 ? "Marco activa la instalación y continúa su viaje por cuenta propia." : "El Cuervo obtiene el control de la instalación. El futuro de las colonias queda en manos de su facción.");
-            if (LastRailUI.Button(new Rect(250,440,780,50), "Menú principal")) LastRailCampaign.ToMenu();
-            LastRailUI.End(old); return;
-        }
         if(shownDialogue!=dialogue){shownDialogue=dialogue;shownUntil=Time.time+6f;}
         LastRailUI.Expedition(StationName,health,fuel,collected,required,stage == 0 ? "Habla con " + contactName : stage == 1 ? "Recupera " + resourceName : stage == 2 ? "Regresa con " + contactName : station == 5 ? "Activa el núcleo de Génesis" : "Sube al Tren Fénix, extremo derecho",prompt,Time.time<shownUntil?dialogue:"");
         if (stage < 3) DrawTag(contact, contactName, 1.6f);

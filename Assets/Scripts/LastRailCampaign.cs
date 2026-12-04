@@ -37,7 +37,7 @@ public static class LastRailCampaign
 
     private static Checkpoint data;
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    private static void ResetSession() { data = null; }
+    private static void ResetSession() { data = null; PendingArrival = -1; }
     private static Checkpoint Data => data ??= new Checkpoint();
     public static int Station => Data.station;
     public static float Health => Data.health;
@@ -176,7 +176,19 @@ public static class LastRailCampaign
         Save();
         return true;
     }
-    public static void Arrive() { SceneManager.LoadScene(Scenes[Station - 1]); }
+    public static int PendingArrival { get; private set; } = -1;
+    public static void ShowArrival(int index)
+    {
+        PendingArrival = index;
+        SceneManager.LoadScene("IntroduccionCinematica");
+    }
+    public static int ConsumeArrival()
+    {
+        int index = PendingArrival;
+        PendingArrival = -1;
+        return index;
+    }
+    public static void Arrive() { ShowArrival(Station - 1); }
     public static void ToMenu() { SceneManager.LoadScene(MenuScene); }
     public static int Finish(int choice, int reputationDelta)
     {
