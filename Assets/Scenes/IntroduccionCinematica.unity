@@ -4199,6 +4199,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CinematicController
   sequence: {fileID: 11400000, guid: 06c385343a0ff374bbbe26d2af2a5d1c, type: 2}
+  endings: {fileID: 11400000, guid: 04ac037532394a5ab199b00996e8fcab, type: 2}
+  arrivals: {fileID: 11400000, guid: d591250de6344d7db08d611dc66aa74e, type: 2}
   art: {fileID: 94278074}
   fade: {fileID: 1856014646}
   backdrop: {fileID: 1382261102}

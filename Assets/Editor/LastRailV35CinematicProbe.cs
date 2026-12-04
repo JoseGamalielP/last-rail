@@ -12,7 +12,7 @@ using UnityEngine.UI;
 using Obj=UnityEngine.Object;
 
 [InitializeOnLoad] public static class LastRailV35CinematicProbe {
-    const string Dir="Verificacion_V35/";static Keyboard kb;static Mouse mouse;static Key key;static bool down;static Vector2 point;static int frame,age;static double began;static Queue<Action> jobs;static RenderTexture rt;
+    static string Dir => Array.IndexOf(Environment.GetCommandLineArgs(), "-lr45Regression") >= 0 ? "Verificacion_V45/Cinematica/" : "Verificacion_V35/";static Keyboard kb;static Mouse mouse;static Key key;static bool down;static Vector2 point;static int frame,age;static double began;static Queue<Action> jobs;static RenderTexture rt;
     static CinematicController C=>Obj.FindFirstObjectByType<CinematicController>();static string Scene=>SceneManager.GetActiveScene().name;
     static LastRailV35CinematicProbe(){EditorApplication.update+=Tick;}
     public static void Run(){if(!Application.isBatchMode||!Environment.GetCommandLineArgs().Contains("-lr34QA"))throw new Exception("Use isolated QA key");Directory.CreateDirectory(Dir);File.WriteAllText(Dir+"pruebas.txt",Application.unityVersion+"\n");EditorSceneManager.OpenScene("Assets/Scenes/MenuPrincipal.unity");SessionState.SetBool("lr35",true);EditorApplication.EnterPlaymode();}

@@ -1,0 +1,258 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &-3419646268016630547
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sombra Vertical
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 8
+  m_Height: 64
+  m_CompleteImageSize: 2048
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 2048
+  _typelessdata: fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff9fffffff9fffffff9fffffff9fffffff9fffffff9fffffff9fffffff9fffffff3fffffff3fffffff3fffffff3fffffff3fffffff3fffffff3fffffff3ffffffedffffffedffffffedffffffedffffffedffffffedffffffedffffffedffffffe7ffffffe7ffffffe7ffffffe7ffffffe7ffffffe7ffffffe7ffffffe7ffffffe1ffffffe1ffffffe1ffffffe1ffffffe1ffffffe1ffffffe1ffffffe1ffffffdbffffffdbffffffdbffffffdbffffffdbffffffdbffffffdbffffffdbffffffd6ffffffd6ffffffd6ffffffd6ffffffd6ffffffd6ffffffd6ffffffd6ffffffd0ffffffd0ffffffd0ffffffd0ffffffd0ffffffd0ffffffd0ffffffd0ffffffcaffffffcaffffffcaffffffcaffffffcaffffffcaffffffcaffffffcaffffffc5ffffffc5ffffffc5ffffffc5ffffffc5ffffffc5ffffffc5ffffffc5ffffffbfffffffbfffffffbfffffffbfffffffbfffffffbfffffffbfffffffbfffffffbaffffffbaffffffbaffffffbaffffffbaffffffbaffffffbaffffffbaffffffb4ffffffb4ffffffb4ffffffb4ffffffb4ffffffb4ffffffb4ffffffb4ffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffaaffffffaaffffffaaffffffaaffffffaaffffffaaffffffaaffffffaaffffffa4ffffffa4ffffffa4ffffffa4ffffffa4ffffffa4ffffffa4ffffffa4ffffff9fffffff9fffffff9fffffff9fffffff9fffffff9fffffff9fffffff9fffffff9affffff9affffff9affffff9affffff9affffff9affffff9affffff9affffff95ffffff95ffffff95ffffff95ffffff95ffffff95ffffff95ffffff95ffffff90ffffff90ffffff90ffffff90ffffff90ffffff90ffffff90ffffff90ffffff8bffffff8bffffff8bffffff8bffffff8bffffff8bffffff8bffffff8bffffff86ffffff86ffffff86ffffff86ffffff86ffffff86ffffff86ffffff86ffffff81ffffff81ffffff81ffffff81ffffff81ffffff81ffffff81ffffff81ffffff7cffffff7cffffff7cffffff7cffffff7cffffff7cffffff7cffffff7cffffff77ffffff77ffffff77ffffff77ffffff77ffffff77ffffff77ffffff77ffffff73ffffff73ffffff73ffffff73ffffff73ffffff73ffffff73ffffff73ffffff6effffff6effffff6effffff6effffff6effffff6effffff6effffff6effffff6affffff6affffff6affffff6affffff6affffff6affffff6affffff6affffff65ffffff65ffffff65ffffff65ffffff65ffffff65ffffff65ffffff65ffffff61ffffff61ffffff61ffffff61ffffff61ffffff61ffffff61ffffff61ffffff5cffffff5cffffff5cffffff5cffffff5cffffff5cffffff5cffffff5cffffff58ffffff58ffffff58ffffff58ffffff58ffffff58ffffff58ffffff58ffffff54ffffff54ffffff54ffffff54ffffff54ffffff54ffffff54ffffff54ffffff50ffffff50ffffff50ffffff50ffffff50ffffff50ffffff50ffffff50ffffff4cffffff4cffffff4cffffff4cffffff4cffffff4cffffff4cffffff4cffffff48ffffff48ffffff48ffffff48ffffff48ffffff48ffffff48ffffff48ffffff44ffffff44ffffff44ffffff44ffffff44ffffff44ffffff44ffffff44ffffff40ffffff40ffffff40ffffff40ffffff40ffffff40ffffff40ffffff40ffffff3cffffff3cffffff3cffffff3cffffff3cffffff3cffffff3cffffff3cffffff38ffffff38ffffff38ffffff38ffffff38ffffff38ffffff38ffffff38ffffff35ffffff35ffffff35ffffff35ffffff35ffffff35ffffff35ffffff35ffffff31ffffff31ffffff31ffffff31ffffff31ffffff31ffffff31ffffff31ffffff2effffff2effffff2effffff2effffff2effffff2effffff2effffff2effffff2affffff2affffff2affffff2affffff2affffff2affffff2affffff2affffff27ffffff27ffffff27ffffff27ffffff27ffffff27ffffff27ffffff27ffffff24ffffff24ffffff24ffffff24ffffff24ffffff24ffffff24ffffff24ffffff21ffffff21ffffff21ffffff21ffffff21ffffff21ffffff21ffffff21ffffff1effffff1effffff1effffff1effffff1effffff1effffff1effffff1effffff1bffffff1bffffff1bffffff1bffffff1bffffff1bffffff1bffffff1bffffff18ffffff18ffffff18ffffff18ffffff18ffffff18ffffff18ffffff18ffffff15ffffff15ffffff15ffffff15ffffff15ffffff15ffffff15ffffff15ffffff13ffffff13ffffff13ffffff13ffffff13ffffff13ffffff13ffffff13ffffff10ffffff10ffffff10ffffff10ffffff10ffffff10ffffff10ffffff10ffffff0effffff0effffff0effffff0effffff0effffff0effffff0effffff0effffff0cffffff0cffffff0cffffff0cffffff0cffffff0cffffff0cffffff0cffffff09ffffff09ffffff09ffffff09ffffff09ffffff09ffffff09ffffff09ffffff07ffffff07ffffff07ffffff07ffffff07ffffff07ffffff07ffffff07ffffff06ffffff06ffffff06ffffff06ffffff06ffffff06ffffff06ffffff06ffffff04ffffff04ffffff04ffffff04ffffff04ffffff04ffffff04ffffff04ffffff03ffffff03ffffff03ffffff03ffffff03ffffff03ffffff03ffffff03ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff01ffffff00ffffff00ffffff00ffffff00ffffff00ffffff00ffffff00ffffff00
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sombra Vertical
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 8
+    height: 64
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 1
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: -3419646268016630547}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000001000200020001000300
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000080c00000004200000000000080400000004200000000000080c0000000c20000000000008040000000c2000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 8
+      height: 64
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 1, y: 4, z: 1, w: 32}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: -3419646268016630547}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000001000200020001000300
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000080c00000004200000000000080400000004200000000000080c0000000c20000000000008040000000c2000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 8
+      height: 64
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 1, y: 4, z: 1, w: 32}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 

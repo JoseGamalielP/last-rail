@@ -13,14 +13,14 @@ TagManager:
   - UI
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - LR Actor
+  - LR Enemy
+  - LR Solid
+  - LR Platform
+  - LR Interaction
+  - LR Projectile
+  - LR Hazard
+  - LR Decoration
   - 
   - 
   - 

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8dae0dc8022464d92a855a074af9a76, type: 3}
+  m_Name: RailInterfaceTheme
+  m_EditorClassIdentifier:
+  primary: {fileID: 2800000, guid: f91a8f792017f6f46920385e04957b02, type: 3}
+  secondary: {fileID: 2800000, guid: 7bdedd369052f2647a14cd1d2de47332, type: 3}
+  panel: {fileID: 2800000, guid: 50f258aa516a13f4785e2a64217be311, type: 3}
+  arrow: {fileID: 2800000, guid: 5cee348d1132f3f4d919fd2adbf6577a, type: 3}
+  ink: {r: 0.965, g: 0.894, b: 0.761, a: 1}
+  accent: {r: 0.957, g: 0.741, b: 0.404, a: 1}
+  dark: {r: 0.098, g: 0.11, b: 0.114, a: 0.89}
